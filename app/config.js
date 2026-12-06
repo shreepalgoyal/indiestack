@@ -4,11 +4,15 @@
    ============================================================ */
 window.INDIE_STACK_CONFIG = {
   /* Used for canonical URLs, the sitemap and share links. No trailing slash. */
-  siteUrl: "https://indiestack.dev",
+  siteUrl: "https://indiestack.pages.dev",
 
-  /* Shown on the about page and in the footer contact link. */
+  /* Shown on the about page. */
   author: "Shreepal Goyal",
-  contact: "hello@indiestack.dev",
+
+  /* Where corrections go. Either an email address ("you@example.com") or a URL
+     (a GitHub issue form, a form endpoint). A URL gets used as the link as-is,
+     so a correction path that actually works beats a pretty address that bounces. */
+  contact: "https://github.com/shreepalgoyal/indiestack/issues/new?title=Correction%3A%20&labels=correction",
 
   /* Privacy-friendly analytics. Set to your domain (e.g. "indiestack.dev")
      to load Plausible; leave empty to load nothing at all. */

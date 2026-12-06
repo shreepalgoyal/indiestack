@@ -322,6 +322,20 @@ if (BASE) {
     urls.map((u) => "  <url><loc>" + u + "</loc></url>").join("\n") +
     "\n</urlset>\n";
   fs.writeFileSync(path.join(APP, "sitemap.xml"), xml);
+
+  /* the hand-written pages (about, method, checker) carry a canonical too — keep
+     them on the same origin as the generated ones, so changing the domain is a
+     one-flag change instead of a hunt through three files */
+  ["about", "method", "check"].forEach((dir) => {
+    const file = path.join(APP, dir, "index.html");
+    if (!fs.existsSync(file)) return;
+    const html = fs.readFileSync(file, "utf8");
+    const fixed = html.replace(
+      /<link rel="canonical" href="[^"]*">/,
+      '<link rel="canonical" href="' + BASE + "/" + dir + '/">'
+    );
+    if (fixed !== html) fs.writeFileSync(file, fixed);
+  });
 }
 
 console.log("pages:   " + entries.length + " tool pages");

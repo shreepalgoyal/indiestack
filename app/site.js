@@ -26,9 +26,13 @@
     });
   }
   if (cfg.contact) {
+    /* an email gets a mailto: link and replaces the label; a URL is used as-is
+       so the page can word the link in its own voice */
+    var isMail = cfg.contact.indexOf("@") > 0 && cfg.contact.indexOf("://") < 0;
     document.querySelectorAll("[data-contact]").forEach(function (el) {
-      el.setAttribute("href", "mailto:" + cfg.contact);
-      el.textContent = cfg.contact;
+      el.setAttribute("href", isMail ? "mailto:" + cfg.contact : cfg.contact);
+      if (isMail) el.textContent = cfg.contact;
+      else el.setAttribute("rel", "noopener");
     });
   }
 
