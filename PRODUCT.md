@@ -40,9 +40,9 @@ The inventory of 112 repos could be copied in an afternoon. What cannot be copie
 
 Confirmed functionality:
 
-- Catalogue of 112 entries across 43 categories, grouped by five commercial-safety families: 60 permissive, 19 Apache (notice), 16 custom (verify), 14 strong copyleft, 3 restricted.
+- Catalogue of 112 entries across 43 categories, grouped by five commercial-safety families: 56 permissive, 19 Apache (notice), 17 custom (verify), 17 copyleft, 3 restricted.
 - Search, sort, dismissible filters, deep-linkable filter state, mobile filter disclosure.
-- Maintenance signal from real `pushed_at` dates: 3 archived, 6 stale past 12 months.
+- Maintenance signal from real `pushed_at` dates: 3 archived, 5 stale past 12 months.
 - Stack builder: per-item licence, combined verdict (*Clear to ship / Review needed / Architecture rule / Not clearable*), removal, and export as Markdown, shareable link, or JSON; notices export.
 - 112 static per-tool pages with canonical URLs, sitemap, robots, structured data.
 - Checker for `owner/repo`, GitHub URL, or SPDX id, including a whole-stack mode of up to 20 repos; licence-drift detection against the audited label.
@@ -57,8 +57,8 @@ Durable constraints (inferred as binding on delegated authority — the user did
 
 Open decisions, recorded rather than invented:
 
-- **Commercial model.** Currently free with no signup. Whether it becomes one of the five playbook products (verified directory, wired boilerplate, managed service, brand bundle, SaaS) is undecided.
-- **Domain.** `indiestack.dev` appears only as a placeholder example in docs; no origin is committed.
+- **Commercial model.** Settled: free, no signup, no product ambition. It is a portfolio piece — the five playbook products in `09-productization-playbook.md` are analysis of the space, not a roadmap.
+- **Domain.** `indiestack.pages.dev` is the committed origin (`app/config.js`). A custom domain is optional and would need `siteUrl` plus a rebuild with `--base`.
 - **Audit cadence.** Monthly refresh is documented as the habit; whether it is enforced is undecided.
 
 ## Brand Commitments

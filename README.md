@@ -28,10 +28,6 @@ No framework, no bundler, no dependencies — plain HTML, CSS and JavaScript ser
 | `npm test` | 68 assertions on the licence engine: families, aliases, SPDX expressions, composites, text detection, typo recovery |
 | `npm run verify` | what CI runs — tests plus the integrity check |
 
-Pushing to `main` deploys to Cloudflare Pages. There is no build step on the host: `app/` is committed already generated.
-
-Also in [`docs/`](docs): the index view and a generated tool page.
-
 ---
 
 ## The one thing to understand first
@@ -49,7 +45,7 @@ Also in [`docs/`](docs): the index view and a generated tool page.
 | **BSL / SSPL / FSL / Elastic** | Restricted | Depends | 🚫 Not open source. Read the use grant. |
 | **Custom / NOASSERTION** | Unknown | Unknown | 🚨 Read the LICENSE file yourself |
 
-**The AGPL trap:** if you modify AGPL software and let users touch it over the network, you must publish your modified source. Plausible, Documenso, DocuSeal, Firecrawl, and Swetrix are AGPL. You can *run* them unmodified and talk to them as separate services. You cannot fork them into your SaaS and keep your changes closed.
+**The AGPL trap:** if you modify AGPL software and let users touch it over the network, you must publish your modified source. Plausible, Documenso, DocuSeal and Firecrawl are AGPL. You can *run* them unmodified and talk to them as separate services. You cannot fork them into your SaaS and keep your changes closed.
 
 **The NOASSERTION trap:** GitHub could not match a standard license. That does not mean "no license" — it usually means a custom or dual license. This is true for n8n (Sustainable Use License), Twenty, NocoDB, Chatwoot, Dub, Formbricks, Medusa, and PostHog. Each of these has a carve-out you must read.
 
@@ -68,17 +64,20 @@ Also in [`docs/`](docs): the index view and a generated tool page.
 | `06-backend-infra-ops.md` | Auth, database, payments, docs, support, CRM, workflow |
 | `07-content-x-creator.md` | Writing, scheduling, repurposing, and audience tooling |
 | `08-automation-scraping-data.md` | Scrapers, browsers, pipelines, data collection |
-| `09-productization-playbook.md` | **The business part.** Five legal ways to monetize this |
+| `09-productization-playbook.md` | Five legal ways to monetise the space — analysis, not a roadmap |
 | `10-app-building-blocks.md` | Auth, payments, search, storage, CMS, flags, forms, commerce — with verdicts |
 | `catalog.csv` | Machine-readable mirror: name, category, url, license, stars, commercial status, archived, last push, notes |
 | `catalog.json` | **Canonical source.** Same data, structured for the app and your own tooling |
 | `DESIGN.md` | The design contract: tokens, type scale, spacing, motion, anti-slop rules |
+| `PRODUCT.md` | The brief it was built against: who it is for, what it promises, what it must never claim |
+| `docs/DEPLOY.md` | Host settings, the no-build-step rule, previews, running your own copy |
+| `docs/MAINTAINING.md` | Monthly metadata refresh and licence re-audit |
 | `app/` | The zero-dependency web app: catalogue, tool pages, checker, stack verdict, light/dark |
 | `app/tool/` | 112 generated static tool pages — one per repo, each with its own URL and verdict |
 | `app/check/` | The licence checker: any repo or SPDX id → the same verdict, no signup |
 | `app/about/` | Who makes it, how it stays honest, what it is not |
 | `app/method/` | The full chain from licence string to verdict, the five groups, the audit, the refusals |
-| `app/config.js` | Site config: contact, analytics, email endpoint — edit before deploying |
+| `app/config.js` | Site config: origin, author, contact, analytics, email endpoint — set for this deployment; edit only if you fork it |
 | `app/site.js` | Config-driven identity, counts, analytics and the optional drift-alert form |
 | `app/licensing.js` | The single rule engine behind the tool pages and the checker, so they cannot disagree |
 | `scripts/build-data.sh` | Regenerate `app/data.js` + `catalog.csv` from `catalog.json` |
@@ -105,7 +104,7 @@ What it does:
 - **Search and sort** — full-text across repo, license and notes; sort by stars, recency, name, safety or category.
 - **Two readings of the same list** — **Cards** for browsing, **Index** for comparing: one 39px row per tool with licence, verdict, stars and last update, sortable from the column headers. The choice persists and travels in the URL.
 - **Command palette** — `⌘K` (or `Ctrl K`) opens one field over the whole product: type to jump to any of the 112 tools, apply a safety or category filter, or run an action (open the stack, copy notices, switch theme or layout). Arrow keys and `↵`; no mouse needed.
-- **Maintenance signal** — real `pushed_at` dates for all 112 entries: archived flag, a "3mo ago" recency line, and a stale marker past 12 months. 3 archived, 6 stale.
+- **Maintenance signal** — real `pushed_at` dates for all 112 entries: archived flag, a "3mo ago" recency line, and a stale marker past 12 months. 3 archived, 5 stale.
 - **Stack builder** — hit `+` on any card; the **Stack** button in the header counts what you picked and opens a drawer with each tool's licence, the combined verdict (*Clear to ship*, *Review needed*, *Architecture rule*, *Not clearable*), per-item removal, and export as Markdown, a shareable link, or JSON.
 - **Starter recipes** — the empty drawer offers three one-click stacks that each land on a different verdict: *Launch a SaaS* (clears to ship), *Ship an AI feature* (architecture rule), *Measure usage yourself* (review needed). Load one, then swap tools in and out.
 - **Collapsible filters on mobile** — under 900px the rail becomes a *Filters* card with an active count: tap to expand. Both chip rows wrap instead of scrolling sideways, the 43 categories preview the ten most-used, and *Show all* reveals the rest without ever hiding a category you already selected.
@@ -118,6 +117,12 @@ What it does:
 - **Licence drift detection** — if a repo's current GitHub licence differs from the audited one, the checker says so instead of quietly showing the old label. Re-licensing is the event that breaks launches.
 - **Light and dark themes** — follows the OS by default, remembers your choice.
 - **Keyboard-first** — skip link to the results, one tab stop per filter group with arrow-key navigation, `/` to search, `⌘K` for the palette, `s` for your stack, `g` to switch cards/index, `t` to switch theme, `Esc` to close. Lighthouse scores 100 for accessibility, best practices and SEO in both themes.
+
+The index view, and a generated tool page:
+
+![Index view: one row per tool, sortable from the column headers](docs/index-view.png)
+
+![A tool page: the verdict, the obligations, and safer alternatives in the same category](docs/tool-page.png)
 
 After editing `catalog.json`, regenerate the app data and the static pages:
 
@@ -141,7 +146,7 @@ Ranked by "how much of a paid product this removes from your to-do list," not by
 3. **`ixartz/SaaS-Boilerplate`** — MIT, 7.5k★. Multi-tenancy, RBAC, Clerk, i18n, Playwright. Most complete free starter.
 4. **`boxyhq/saas-starter-kit`** — Apache-2.0, 5k★. The only major starter with SAML SSO. Sell to enterprise.
 5. **`supabase/supabase`** — Apache-2.0, 115k★. Postgres + auth + storage + realtime. The default backend.
-6. **`anthropics/skills`** — Custom license, 200k★. Anthropic's own skill library. *Read the license before reselling.*
+6. **`anthropics/skills`** — per-skill licences, 200k★. Anthropic's own skill library. *Each skill has its own terms — read the one you take.*
 7. **`obra/superpowers`** — MIT, 326k★. The highest-signal agent workflow repo on GitHub right now.
 8. **`punkpeye/awesome-mcp-servers`** — MIT, 98k★. The canonical MCP index. Your map of the entire tool surface.
 9. **`public-apis/public-apis`** — MIT, 501k★. 1,400+ free APIs. Raw material for any data product.
@@ -153,20 +158,20 @@ Ranked by "how much of a paid product this removes from your to-do list," not by
 15. **`vercel/ai`** — Apache-2.0, 28k★. The AI SDK. Streaming, tools, providers in one abstraction.
 16. **`calcom/cal.com`** — MIT, 50k★. Scheduling. A whole product category you don't have to build.
 17. **`documenso/documenso`** — AGPL-3.0, 16k★. DocuSign alternative. Run it, don't fork it.
-18. **`novnc`-class self-hosted tools via `awesome-selfhosted`** — 340k★. The master index of "SaaS you can replace."
+18. **`awesome-selfhosted/awesome-selfhosted`** — CC-BY-SA-3.0, 340k★. The master index of "SaaS you can replace." The share-alike covers the list text, not the tools it links to.
 19. **`umami-software/umami`** — MIT, 40k★. Analytics you can self-host and embed.
 20. **`plausible/analytics`** — AGPL-3.0, 30k★. Cleanest analytics dashboard in the category. AGPL — read `00`.
 21. **`n8n-io/n8n`** — Sustainable Use License, 212k★. Workflow automation. **Not** MIT — read `00`.
 22. **`firecrawl/firecrawl`** — AGPL-3.0, 210k★. Web-to-markdown for AI. Best-in-class, license-constrained.
 23. **`browser-use/browser-use`** — MIT, 122k★. Agentic browser control. MIT means you can build a product on it.
-24. **`medusajs/medusa`** — Custom, 37k★. Commerce backend. Check the license per-package.
+24. **`medusajs/medusa`** — MIT core, 37k★. Commerce backend. The MIT core is shippable; check the per-package carve-outs.
 25. **`resend/react-email`** — MIT, 20k★. Transactional email as React components. Instantly better onboarding emails.
 
 ---
 
 ## The five products hiding in this list
 
-Detailed in `09-productization-playbook.md`. Short version:
+Detailed in `09-productization-playbook.md`. It was written before I decided to keep this free as a portfolio piece — it is analysis of the space, not a roadmap I am following. Short version:
 
 1. **A verified directory** — curation + freshness + license grading. You cannot copyright facts, but you can own the verification work. This is the highest-margin, lowest-risk option.
 2. **A wired-up boilerplate** — take MIT-only pieces and do the integration work nobody wants to do. Sell the wiring, not the code.
@@ -176,87 +181,15 @@ Detailed in `09-productization-playbook.md`. Short version:
 
 ---
 
-## Publishing it
+## Deploying and maintaining
 
-Live at **https://indiestack.pages.dev**. The GitHub repo is connected to the
-Cloudflare Pages project, so **a push to `main` is the deploy** — no manual
-upload, no CI file to maintain.
-
-| Setting | Value |
-|---|---|
-| Project | `indiestack` |
-| Repo | `shreepalgoyal/indiestack`, branch `main` |
-| Build command | *(none — `app/` is committed already built)* |
-| Output directory | `app` |
-
-Because there is no build step, **generated files must be regenerated before
-you push**. The deploy publishes whatever is in `app/`, so committing a change
-to `catalog.json` without rebuilding `app/data.js` ships stale data:
+A push to `main` deploys: the repo is wired to Cloudflare Pages and there is no build step on the host, because `app/` is committed already generated. That means generated output has to be rebuilt before you push a change to `catalog.json`:
 
 ```bash
-# after editing catalog.json or scripts/
 ./scripts/build-data.sh
 node scripts/build-pages.js --base=https://indiestack.pages.dev
+npm run verify        # fails if the committed output is out of sync
 git add -A && git commit -m "…" && git push      # deploys
 ```
 
-Preview deployments are enabled: pushing any other branch, or opening a pull
-request, produces its own `<hash>.indiestack.pages.dev` URL and a PR comment,
-so you can check a change before it reaches production.
-
-Anything else works too, since the output is plain static files:
-
-```bash
-cd app && python3 -m http.server 4321   # local
-npx vercel --prod                        # or Vercel
-```
-
-### Before you go live
-
-Edit `app/config.js` — it is the only file that needs your details:
-
-| Field | What it does | Leave empty? |
-|---|---|---|
-| `siteUrl` | Canonical URLs and share links | No |
-| `author` / `contact` | About page and the correction address | No |
-| `analyticsDomain` | Loads Plausible for that domain | Yes — nothing loads |
-| `emailEndpoint` | Any URL that accepts `POST {"email": "..."}` (Buttondown, Formspree, a Worker) | Yes — the capture form stays hidden instead of pretending to work |
-
-Then commit and push. Check `/about/`, `/method/`, `/check/` and one `/tool/…/`
-page in both themes on the preview URL before merging.
-
-What the static output gives you that the single-page app could not: 116
-indexable URLs, `SoftwareSourceCode` structured data per tool, canonical links,
-Open Graph tags, and a `robots.txt` that points at the sitemap.
-
----
-
-## How to keep this current
-
-Refresh stars, archive status and last-push dates for every entry (uses your `gh` login, so 5,000 req/hour):
-
-```bash
-gh auth login
-./scripts/refresh-metadata.py            # add --dry-run to preview
-./scripts/build-data.sh
-```
-
-Refresh the exact LICENSE file links (needed once, and after adding entries):
-
-```bash
-./scripts/fetch-license-urls.py
-```
-
-Full licence re-audit, which also flags any repo whose licence changed:
-
-```bash
-GITHUB_TOKEN=ghp_xxx ./scripts/audit.sh   # token lifts the 60 req/hr limit
-```
-
-The script writes `audit-YYYY-MM-DD.csv` with the current license, stars, archive flag and last push for every entry. Any single repo can also be checked by hand:
-
-```bash
-gh api repos/OWNER/REPO --jq '{license: .license.spdx_id, stars: .stargazers_count, archived: .archived, pushed: .pushed_at}'
-```
-
-Re-run it monthly. Licenses change — projects relicense from MIT to BSL all the time (HashiCorp, Elastic, MongoDB all did). The version you audited is the version you can rely on; a `git pull` can silently change your obligations.
+Host settings, preview deployments and how to run your own copy are in [`docs/DEPLOY.md`](docs/DEPLOY.md). The monthly metadata refresh and licence re-audit are in [`docs/MAINTAINING.md`](docs/MAINTAINING.md) — licences change, and the version you audited is the version you can rely on.
