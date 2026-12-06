@@ -1,10 +1,30 @@
 # Indie Stack
 
-A license-audited inventory of open-source repos, MCP servers, agent skills, UI systems, and self-hosted infrastructure that indie hackers, SaaS founders, and dev-tool builders actually reuse.
+**Live: [indiestack.pages.dev](https://indiestack.pages.dev)** — a licence-audited catalogue of 112 open-source tools, and a checker that answers one question: *can you legally charge money for what you built with this?*
 
-Built for one purpose: **turning other people's open source into your paid product, bundle, or brand — legally.**
+![The catalogue: 112 tools, filtered by commercial safety](docs/catalogue.png)
 
-Every one of the **112 entries** was checked against the GitHub API for license, stars, archive status, and last push on **2026-12-02**. Where GitHub reported `NOASSERTION`, the repository's LICENSE file was read by hand and the entry carries a composite label such as `MIT + EE`. Licenses are the whole game. Read `00-licensing.md` before you build anything commercial.
+Every one of the **112 entries** was checked against the GitHub API for licence, stars, archive status and last push on **2026-12-02**. Where GitHub reported `NOASSERTION`, the LICENSE file was read by hand. Each repo carries a verdict — *ship it*, *keep the notices*, *run it as a service but don't fork it*, *read the grant*, or *don't resell it* — instead of a licence name with no consequence attached.
+
+Licences are the whole game. Read [`00-licensing.md`](00-licensing.md) before you build anything commercial.
+
+The checker takes a repo, a licence id, or a whole stack of up to 20 repos and returns the same verdict, live from the GitHub API. When GitHub cannot name the licence it reads the LICENSE text and matches it; when there is no licence at all it says so, rather than guessing.
+
+![The checker: cal.com resolved live from GitHub](docs/checker.png)
+
+## How it is built
+
+No framework, no bundler, no dependencies — plain HTML, CSS and JavaScript served as static files. `catalog.json` is the only source of truth; the site, the CSV and all 112 pages are generated from it.
+
+| Command | Output |
+|---|---|
+| `./scripts/build-data.sh` | `app/data.js`, `catalog.csv` |
+| `node scripts/build-pages.js --base=https://…` | 112 tool pages, `sitemap.xml`, `robots.txt` |
+| `cd app && python3 -m http.server 4321` | local preview |
+
+Pushing to `main` deploys to Cloudflare Pages. There is no build step on the host: `app/` is committed already generated.
+
+Also in [`docs/`](docs): the index view and a generated tool page.
 
 ---
 
