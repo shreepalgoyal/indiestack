@@ -29,5 +29,8 @@ jobs:
       # obligations, a tool page missing from the sitemap, duplicate ids, a page
       # without exactly one h1, an img without alt, and — the one that bites —
       # committed output that no longer matches catalog.json.
+      - name: Licence engine tests
+        run: npm run test
+
       - name: Integrity and generated files in sync
         run: node scripts/check-site.js --build

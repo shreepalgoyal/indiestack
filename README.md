@@ -25,6 +25,8 @@ No framework, no bundler, no dependencies — plain HTML, CSS and JavaScript ser
 | `cd app && python3 -m http.server 4321` | local preview |
 | `npm run check` | integrity: links, ids, h1, alt, sitemap, licence consistency |
 | `npm run check:build` | the same, plus "is the committed output still in sync with `catalog.json`" |
+| `npm test` | 68 assertions on the licence engine: families, aliases, SPDX expressions, composites, text detection, typo recovery |
+| `npm run verify` | what CI runs — tests plus the integrity check |
 
 Pushing to `main` deploys to Cloudflare Pages. There is no build step on the host: `app/` is committed already generated.
 
