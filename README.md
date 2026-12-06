@@ -50,10 +50,16 @@ Every one of the **112 entries** was checked against the GitHub API for license,
 | `app/` | The zero-dependency web app: catalogue, tool pages, checker, stack verdict, light/dark |
 | `app/tool/` | 112 generated static tool pages — one per repo, each with its own URL and verdict |
 | `app/check/` | The licence checker: any repo or SPDX id → the same verdict, no signup |
+| `app/about/` | Who makes it, how it stays honest, what it is not |
+| `app/method/` | The full chain from licence string to verdict, the five groups, the audit, the refusals |
+| `app/config.js` | Site config: contact, analytics, email endpoint — edit before deploying |
+| `app/site.js` | Config-driven identity, counts, analytics and the optional drift-alert form |
 | `app/licensing.js` | The single rule engine behind the tool pages and the checker, so they cannot disagree |
 | `scripts/build-data.sh` | Regenerate `app/data.js` + `catalog.csv` from `catalog.json` |
 | `scripts/build-pages.js` | Generate the 112 tool pages, `robots.txt` and `sitemap.xml` from `app/data.js` |
 | `scripts/refresh-metadata.py` | Refresh stars, archive flag and last-push date for all 112 entries via `gh` |
+| `scripts/fetch-license-urls.py` | Store the exact LICENSE file URL per repo, so every tool page can link to the evidence |
+| `LICENSE` / `LICENSE-DATA` | MIT for the code, CC BY 4.0 for the catalogue data |
 | `scripts/audit.sh` | Re-check every repo's license and maintenance status against GitHub |
 
 ---
@@ -147,27 +153,42 @@ Detailed in `09-productization-playbook.md`. Short version:
 ## Publishing it
 
 The whole thing is static files in `app/` — no build step, no server, no
-database. Any host that serves a folder works.
+database. `_headers` and `_redirects` are read by Cloudflare Pages; `vercel.json`
+does the same job for Vercel. `404.html` is picked up by both.
 
 ```bash
-# Vercel
-npx vercel app --prod
-
-# Cloudflare Pages
+# Cloudflare Pages (recommended: free, fast, reads _headers + _redirects)
 npx wrangler pages deploy app --project-name indie-stack
+
+# Vercel
+npx vercel --prod
 
 # or literally anything
 cd app && python3 -m http.server 4321
 ```
 
-Set `SITE_URL` (or pass `--base`) before building pages so the sitemap and the
-canonical tags point at the real origin:
+Build the pages against the real origin first, or the sitemap and canonical
+tags will point at the wrong place:
 
 ```bash
-SITE_URL=https://indiestack.dev node scripts/build-pages.js
+node scripts/build-pages.js --base=https://yourdomain.com
 ```
 
-What the static output gives you that the single-page app could not: 114
+### Before you go live
+
+Edit `app/config.js` — it is the only file that needs your details:
+
+| Field | What it does | Leave empty? |
+|---|---|---|
+| `siteUrl` | Canonical URLs and share links | No |
+| `author` / `contact` | About page and the correction address | No |
+| `analyticsDomain` | Loads Plausible for that domain | Yes — nothing loads |
+| `emailEndpoint` | Any URL that accepts `POST {"email": "..."}` (Buttondown, Formspree, a Worker) | Yes — the capture form stays hidden instead of pretending to work |
+
+Then: `./scripts/build-data.sh && node scripts/build-pages.js --base=https://yourdomain.com`,
+deploy, and check `/about/`, `/method/`, `/check/` and one `/tool/…/` page in both themes.
+
+What the static output gives you that the single-page app could not: 116
 indexable URLs, `SoftwareSourceCode` structured data per tool, canonical links,
 Open Graph tags, and a `robots.txt` that points at the sitemap.
 
@@ -181,6 +202,12 @@ Refresh stars, archive status and last-push dates for every entry (uses your `gh
 gh auth login
 ./scripts/refresh-metadata.py            # add --dry-run to preview
 ./scripts/build-data.sh
+```
+
+Refresh the exact LICENSE file links (needed once, and after adding entries):
+
+```bash
+./scripts/fetch-license-urls.py
 ```
 
 Full licence re-audit, which also flags any repo whose licence changed:

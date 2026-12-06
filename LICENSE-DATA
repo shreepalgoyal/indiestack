@@ -1,0 +1,19 @@
+The catalogue data is licensed under CC BY 4.0.
+
+Covered: catalog.json, catalog.csv, app/data.js, and the written notes,
+category assignments and commercial verdicts in them.
+
+You may copy, redistribute, remix, transform and build on the data, including
+for commercial purposes, provided you:
+
+  1. give appropriate credit to Indie Stack and link to this repository;
+  2. link to the licence;
+  3. indicate whether you changed anything.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Plain-language summary: https://creativecommons.org/licenses/by/4.0/
+
+The code in app/ and scripts/ is MIT — see LICENSE.
+
+Why open: a tool that tells you what you may do with other people's work should
+be explicit about what you may do with its own. Attribution is the whole ask.

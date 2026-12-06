@@ -175,6 +175,60 @@
 /* inline links in prose carry an underline: colour alone is not a cue */
 .tp-main p a, .tp-note a, .tp-sub a, .ck-lede a, .ck-foot a { text-decoration: underline; text-underline-offset: 2px; }
 
+
+/* ---- licence-drift capture ---- */
+.ck-mail {
+  margin: 26px 0 0; padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+}
+.ck-mail > label {
+  display: block; font-size: 14px; font-weight: 600; color: var(--text);
+  margin-bottom: 10px;
+}
+.ck-mail__row { display: flex; gap: 8px; flex-wrap: wrap; }
+.ck-mail__row input {
+  flex: 1 1 220px; min-width: 0;
+  font: inherit; font-size: 14px; color: var(--text);
+  background: var(--surface); border: 1px solid var(--line-2);
+  border-radius: 8px; padding: 9px 12px;
+}
+.ck-mail__row input:focus-visible { outline: 2px solid var(--text); outline-offset: 1px; }
+.ck-mail__note { font-size: 12.5px; color: var(--dim-2); margin: 8px 0 0; }
+
+/* a licence-file link inside the facts rail */
+.fact dd a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 2px; }
+.fact dd a:hover { text-decoration-color: currentColor; }
+
+/* ---- long-form pages: about, method ---- */
+.doc { max-width: 68ch; }
+.doc p { font-size: 16px; line-height: 1.7; color: var(--dim); margin: 0 0 16px; }
+.doc .lead { font-size: 19px; line-height: 1.55; color: var(--text); margin: 0 0 26px; letter-spacing: -0.008em; }
+.doc h2 {
+  font-size: 21px; font-weight: 600; letter-spacing: -0.015em; color: var(--text);
+  margin: 40px 0 12px;
+}
+.doc h3 { font-size: 15px; font-weight: 600; color: var(--text); margin: 22px 0 6px; }
+.doc ul, .doc ol { margin: 0 0 16px; padding-left: 20px; color: var(--dim); font-size: 15.5px; line-height: 1.7; }
+.doc li { margin-bottom: 7px; }
+.doc a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--line-2); }
+.doc a:hover { text-decoration-color: currentColor; }
+.doc code { font-family: var(--mono); font-size: 13px; color: var(--text); }
+.doc__meta { font-family: var(--mono); font-size: 12px; color: var(--dim-2); margin: 0 0 30px; }
+.doc hr { border: 0; border-top: 1px solid var(--line); margin: 38px 0; }
+.doc table { width: 100%; border-collapse: collapse; margin: 0 0 22px; font-size: 14.5px; }
+.doc th {
+  text-align: left; font-family: var(--mono); font-size: 10.5px; font-weight: 500;
+  letter-spacing: .09em; text-transform: uppercase; color: var(--dim-2);
+  padding: 0 12px 8px 0; border-bottom: 1px solid var(--line-2); white-space: nowrap;
+}
+.doc td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--line); color: var(--dim); vertical-align: top; }
+.doc td:first-child { color: var(--text); font-weight: 500; white-space: nowrap; }
+.doc__note {
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  padding: 14px 0; margin: 26px 0; color: var(--dim);
+}
+.doc__note strong { color: var(--text); }
+
 /* ---- nav in the topbar ---- */
 .tp-nav { display: flex; gap: 2px; align-items: center; }
 .tp-nav .tab { display: inline-flex; align-items: center; }

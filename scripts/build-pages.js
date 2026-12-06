@@ -239,6 +239,7 @@ ${JSON.stringify({
     <aside class="tp-facts" aria-label="Repository facts">
       <dl>
         ${factRow("Licence", esc(e.license || "unknown"))}
+        ${e.license_url ? factRow("Licence file", '<a href="' + esc(e.license_url) + '" target="_blank" rel="noopener">' + esc(e.license_path || "LICENSE") + " ↗</a>") : ""}
         ${factRow("Category", esc(catLabel(e.category)))}
         ${factRow("Stars", fmtStars(e.stars))}
         ${factRow("Last push", e.last_push ? esc(freshText(e.last_push)) : "not checked", freshText(e.last_push).indexOf("y ") > -1 ? "is-stale" : "")}
@@ -251,10 +252,12 @@ ${JSON.stringify({
 
   <footer class="tp-foot">
     <p>Informational, not legal advice. Licences change between versions — check the version you install.</p>
-    <p><a href="../../">Indie Stack</a> · ${entries.length} audited tools · ${esc(meta.generated || "")}</p>
+    <p><a href="../../">Indie Stack</a> · <a href="../../about/">About</a> · <a href="../../method/">Method</a> · ${entries.length} audited tools · ${esc(meta.generated || "")}</p>
   </footer>
 </main>
 
+<script src="../../config.js"></script>
+<script src="../../site.js"></script>
 <script>
 (function () {
   var btn = document.getElementById("themeBtn");
@@ -312,7 +315,8 @@ fs.writeFileSync(path.join(APP, "robots.txt"), robots);
 
 /* sitemap only makes sense with a real origin */
 if (BASE) {
-  const urls = [BASE + "/", BASE + "/check/"].concat(entries.map((e) => BASE + "/tool/" + e.id + "/"));
+  const urls = [BASE + "/", BASE + "/check/", BASE + "/about/", BASE + "/method/"]
+    .concat(entries.map((e) => BASE + "/tool/" + e.id + "/"));
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map((u) => "  <url><loc>" + u + "</loc></url>").join("\n") +
@@ -322,4 +326,4 @@ if (BASE) {
 
 console.log("pages:   " + entries.length + " tool pages");
 console.log("robots:  app/robots.txt");
-console.log(BASE ? "sitemap: app/sitemap.xml (" + (entries.length + 2) + " urls)" : "sitemap: skipped (pass --base=https://yourdomain.com)");
+console.log(BASE ? "sitemap: app/sitemap.xml (" + (entries.length + 4) + " urls)" : "sitemap: skipped (pass --base=https://yourdomain.com)");

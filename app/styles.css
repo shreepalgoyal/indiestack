@@ -995,6 +995,8 @@ body, .modal { font-variant-numeric: tabular-nums; }
   font-family: var(--mono); font-size: 12px; color: var(--dim-2);
 }
 .sitefoot b { color: var(--dim); font-weight: 500; }
+.sitefoot a { color: var(--dim); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 2px; }
+.sitefoot a:hover { color: var(--text); text-decoration-color: currentColor; }
 
 .toast {
   position: fixed; left: 50%; bottom: 26px; z-index: 90;

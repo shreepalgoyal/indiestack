@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found — Indie Stack</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark light">
+<script>
+  try {
+    var t = localStorage.getItem("indie-stack-theme");
+    if (t === "light" || (!t && matchMedia("(prefers-color-scheme: light)").matches)) {
+      document.documentElement.setAttribute("data-theme", t || "light");
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tool.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="/" aria-label="indiestack — home">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M8 9.5h8M8 13h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <span class="brand__text">indie<b>stack</b></span>
+    </a>
+    <nav class="tp-nav" aria-label="Sections">
+      <a class="tab" href="/">Catalogue</a>
+      <a class="tab" href="/check/">Checker</a>
+    </nav>
+  </div>
+</header>
+
+<main class="tp" id="main">
+  <header class="tp-hero">
+    <h1>That page is not in the catalogue.</h1>
+    <p class="tp-note">The link may be old, or the tool may have been renamed. Everything is reachable from two places.</p>
+  </header>
+  <div class="tp-cta__row">
+    <a class="btn btn--primary" href="/">Browse the catalogue</a>
+    <a class="btn" href="/check/">Check a repo</a>
+  </div>
+  <footer class="tp-foot">
+    <p>Informational, not legal advice.</p>
+    <p><a href="/">Indie Stack</a> · <a href="/about/">About</a> · <a href="/method/">Method</a></p>
+  </footer>
+</main>
+</body>
+</html>

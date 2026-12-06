@@ -23,7 +23,9 @@
       "commercial": "yes",
       "note": "List of lists. CC0 means zero obligations. Best research starting point.",
       "archived": false,
-      "last_push": "2026-09-02"
+      "last_push": "2026-09-02",
+      "license_url": "https://github.com/sindresorhus/awesome/blob/main/license",
+      "license_path": "license"
     },
     {
       "name": "public-apis/public-apis",
@@ -33,7 +35,9 @@
       "commercial": "yes",
       "note": "1400+ free APIs. Raw material for data products.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/public-apis/public-apis/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "awesome-selfhosted/awesome-selfhosted",
@@ -43,7 +47,9 @@
       "commercial": "yes",
       "note": "Every self-hostable app. Strict entry rules: 4+ months old, no LLM-generated PRs.",
       "archived": false,
-      "last_push": "2026-11-28"
+      "last_push": "2026-11-28",
+      "license_url": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "bradtraversy/design-resources-for-developers",
@@ -53,7 +59,9 @@
       "commercial": "yes",
       "note": "Design/UI/stock/font resources.",
       "archived": false,
-      "last_push": "2026-11-26"
+      "last_push": "2026-11-26",
+      "license_url": "https://github.com/bradtraversy/design-resources-for-developers/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "goabstract/Awesome-Design-Tools",
@@ -63,7 +71,9 @@
       "commercial": "yes",
       "note": "Design tooling. Stale since 2024.",
       "archived": false,
-      "last_push": "2024-07-28"
+      "last_push": "2024-07-28",
+      "license_url": "https://github.com/goabstract/Awesome-Design-Tools/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "mezod/awesome-indie",
@@ -73,7 +83,9 @@
       "commercial": "yes",
       "note": "Indie hacker canon: communities, newsletters, revenue stories.",
       "archived": false,
-      "last_push": "2024-06-12"
+      "last_push": "2024-06-12",
+      "license_url": "https://github.com/mezod/awesome-indie/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "andrew-whitefield/saas-directories-list",
@@ -83,7 +95,9 @@
       "commercial": "yes",
       "note": "320+ SaaS/AI directories A-Z. Cleanest legal bulk source for a submissions product.",
       "archived": false,
-      "last_push": "2026-06-25"
+      "last_push": "2026-06-25",
+      "license_url": "https://github.com/andrew-whitefield/saas-directories-list/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "punkpeye/awesome-mcp-servers",
@@ -93,7 +107,9 @@
       "commercial": "yes",
       "note": "Canonical MCP index. ~4400 curated entries.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/punkpeye/awesome-mcp-servers/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "nextjs/saas-starter",
@@ -103,7 +119,9 @@
       "archived": false,
       "last_push": "2025-12-11",
       "commercial": "yes",
-      "note": "Vercel's reference. Minimal by design. Last push 2025-12; pins Next canary."
+      "note": "Vercel's reference. Minimal by design. Last push 2025-12; pins Next canary.",
+      "license_url": "https://github.com/nextjs/saas-starter/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "ixartz/SaaS-Boilerplate",
@@ -113,7 +131,9 @@
       "archived": false,
       "last_push": "2026-12-01",
       "commercial": "yes",
-      "note": "Most complete free starter: multi-tenancy, RBAC, Clerk, i18n, Playwright."
+      "note": "Most complete free starter: multi-tenancy, RBAC, Clerk, i18n, Playwright.",
+      "license_url": "https://github.com/ixartz/SaaS-Boilerplate/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "boxyhq/saas-starter-kit",
@@ -123,7 +143,9 @@
       "archived": false,
       "last_push": "2026-07-20",
       "commercial": "yes+notice",
-      "note": "Only major free starter with SAML SSO + directory sync. Keep NOTICE file."
+      "note": "Only major free starter with SAML SSO + directory sync. Keep NOTICE file.",
+      "license_url": "https://github.com/boxyhq/saas-starter-kit/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "mickasmt/next-saas-stripe-starter",
@@ -133,7 +155,9 @@
       "archived": false,
       "last_push": "2026-09-28",
       "commercial": "yes",
-      "note": "Auth.js v5 + Prisma + Neon + Stripe + Resend. Cleanest default look."
+      "note": "Auth.js v5 + Prisma + Neon + Stripe + Resend. Cleanest default look.",
+      "license_url": "https://github.com/mickasmt/next-saas-stripe-starter/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "async-labs/saas",
@@ -143,7 +167,9 @@
       "archived": false,
       "last_push": "2025-03-21",
       "commercial": "yes",
-      "note": "MongoDB/MUI stack. Older but solid. Last push 2025-03."
+      "note": "MongoDB/MUI stack. Older but solid. Last push 2025-03.",
+      "license_url": "https://github.com/async-labs/saas/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "advantailabs/kostra-boilerplate",
@@ -153,7 +179,9 @@
       "archived": false,
       "last_push": "2026-10-21",
       "commercial": "verify:custom",
-      "note": "Only free starter with usage-based/credit billing. README says MIT but GitHub cannot match text."
+      "note": "Only free starter with usage-based/credit billing. README says MIT but GitHub cannot match text.",
+      "license_url": "https://github.com/advantailabs/kostra-boilerplate/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "vercel/nextjs-subscription-payments",
@@ -163,7 +191,9 @@
       "archived": true,
       "last_push": "2025-01-23",
       "commercial": "yes",
-      "note": "ARCHIVED 2025. Read it, don't build on it."
+      "note": "ARCHIVED 2025. Read it, don't build on it.",
+      "license_url": "https://github.com/vercel/nextjs-subscription-payments/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "anthropics/skills",
@@ -173,7 +203,9 @@
       "commercial": "verify:custom",
       "note": "Anthropic's skill library. Many Apache-2.0 but license varies PER SKILL. Check folders.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": null,
+      "license_path": null
     },
     {
       "name": "obra/superpowers",
@@ -183,7 +215,9 @@
       "commercial": "yes",
       "note": "Plan-first development methodology as skills. Highest-signal repo in category.",
       "archived": false,
-      "last_push": "2026-11-28"
+      "last_push": "2026-11-28",
+      "license_url": "https://github.com/obra/superpowers/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "hesreallyhim/awesome-claude-code",
@@ -193,7 +227,9 @@
       "commercial": "verify:custom",
       "note": "Commands/hooks/workflows index. Read LICENSE.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/hesreallyhim/awesome-claude-code/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "wshobson/agents",
@@ -203,7 +239,9 @@
       "commercial": "yes",
       "note": "80+ subagent definitions.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/wshobson/agents/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "vercel-labs/skills",
@@ -213,7 +251,9 @@
       "commercial": "yes",
       "note": "The npx skills installer. Use to pull anything else.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/vercel-labs/skills/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "VoltAgent/awesome-agent-skills",
@@ -223,7 +263,9 @@
       "commercial": "yes",
       "note": "1000+ curated skills, explicitly not mass-generated.",
       "archived": false,
-      "last_push": "2026-11-29"
+      "last_push": "2026-11-29",
+      "license_url": "https://github.com/VoltAgent/awesome-agent-skills/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "davila7/claude-code-templates",
@@ -233,7 +275,9 @@
       "commercial": "yes",
       "note": "Templates + CLI.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/davila7/claude-code-templates/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "alirezarezvani/claude-skills",
@@ -243,7 +287,9 @@
       "commercial": "yes",
       "note": "400+ skills across engineering, marketing, finance, C-suite. 824 stdlib Python tools.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/alirezarezvani/claude-skills/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "EthicalML/agent-skills-marketplace",
@@ -253,7 +299,9 @@
       "commercial": "yes+notice",
       "note": "Institute-maintained. Installs into Claude Code AND Copilot CLI.",
       "archived": false,
-      "last_push": "2026-11-28"
+      "last_push": "2026-11-28",
+      "license_url": "https://github.com/EthicalML/agent-skills-marketplace/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "modelcontextprotocol/servers",
@@ -263,7 +311,9 @@
       "commercial": "verify:custom",
       "note": "First-party reference servers. Check each server folder.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "shadcn-ui/ui",
@@ -273,7 +323,9 @@
       "commercial": "yes",
       "note": "Copy-paste React components you own as source. The default base for paid UI products.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "tailwindlabs/tailwindcss",
@@ -283,7 +335,9 @@
       "commercial": "yes",
       "note": "Styling substrate. Committed to staying MIT.",
       "archived": false,
-      "last_push": "2026-11-27"
+      "last_push": "2026-11-27",
+      "license_url": "https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "saadeghi/daisyui",
@@ -293,7 +347,9 @@
       "commercial": "yes",
       "note": "Semantic class names + 35 themes.",
       "archived": false,
-      "last_push": "2026-11-26"
+      "last_push": "2026-11-26",
+      "license_url": "https://github.com/saadeghi/daisyui/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "heroui-inc/heroui",
@@ -303,7 +359,9 @@
       "commercial": "yes+notice",
       "note": "Accessible React components on React Aria + Tailwind v4. Formerly NextUI.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/heroui-inc/heroui/blob/v3/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "magicuidesign/magicui",
@@ -313,7 +371,9 @@
       "commercial": "yes",
       "note": "Animated landing sections. The premium-feel shortcut.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "assistant-ui/assistant-ui",
@@ -323,7 +383,9 @@
       "commercial": "yes",
       "note": "Chat UI primitives for AI products.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/assistant-ui/assistant-ui/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "tremorlabs/tremor",
@@ -333,7 +395,9 @@
       "commercial": "yes+notice",
       "note": "Dashboard charts and KPI cards. Last push 2025-10.",
       "archived": false,
-      "last_push": "2025-10-10"
+      "last_push": "2025-10-10",
+      "license_url": "https://github.com/tremorlabs/tremor/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "steven-tey/precedent",
@@ -343,7 +407,9 @@
       "commercial": "yes",
       "note": "Aesthetic Next.js starter. Last push 2024. Steal the taste.",
       "archived": false,
-      "last_push": "2024-10-02"
+      "last_push": "2024-10-02",
+      "license_url": "https://github.com/steven-tey/precedent/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "lucide-icons/lucide",
@@ -353,7 +419,9 @@
       "commercial": "yes",
       "note": "2000+ icons. ISC = zero friction. Safest asset category to bundle.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "tabler/tabler-icons",
@@ -363,7 +431,9 @@
       "commercial": "yes",
       "note": "6000+ icons on one grid. Best for dense dashboards.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "supabase/supabase",
@@ -373,7 +443,9 @@
       "commercial": "yes+notice",
       "note": "Postgres + auth + storage + realtime. Default backend. Standard Postgres = no lock-in.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/supabase/supabase/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "appwrite/appwrite",
@@ -383,7 +455,9 @@
       "commercial": "yes+notice",
       "note": "All-in-one BaaS, best for web+mobile. Own API over MariaDB.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/appwrite/appwrite/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "pocketbase/pocketbase",
@@ -393,7 +467,9 @@
       "archived": true,
       "last_push": "2026-10-26",
       "commercial": "yes",
-      "note": "Single binary + SQLite. WARNING: repo archived 2026-10. Check maintenance."
+      "note": "Single binary + SQLite. WARNING: repo archived 2026-10. Check maintenance.",
+      "license_url": "https://github.com/pocketbase/pocketbase/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "nhost/nhost",
@@ -403,7 +479,9 @@
       "commercial": "yes",
       "note": "Postgres + Hasura GraphQL + auth + storage.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/nhost/nhost/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "umami-software/umami",
@@ -413,7 +491,9 @@
       "commercial": "yes",
       "note": "Lightest analytics. MIT means no AGPL concern. Start here.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/umami-software/umami/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "plausible/analytics",
@@ -423,7 +503,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Cleanest dashboard. Run unmodified as a service only. Never fork into your SaaS.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/plausible/analytics/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "PostHog/posthog",
@@ -433,7 +515,9 @@
       "commercial": "verify:custom",
       "note": "Product analytics + replay + flags. Heavy stack (ClickHouse/Kafka). ee/ is proprietary.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/PostHog/posthog/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "matomo-org/matomo",
@@ -443,7 +527,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "GA4 replacement. Heatmaps/session replay are paid plugins.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/matomo-org/matomo/blob/6.x-dev/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "arp242/goatcounter",
@@ -453,7 +539,9 @@
       "commercial": "yes",
       "note": "Tiniest analytics setup: one Go binary.",
       "archived": false,
-      "last_push": "2026-09-27"
+      "last_push": "2026-09-27",
+      "license_url": "https://github.com/arp242/goatcounter/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "n8n-io/n8n",
@@ -463,7 +551,9 @@
       "commercial": "restricted",
       "note": "Free to use in your business. FORBIDS reselling as a hosted service. Not OSI open source.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "calcom/cal.com",
@@ -473,7 +563,9 @@
       "commercial": "yes",
       "note": "Scheduling. MIT for a whole product category is notable.",
       "archived": false,
-      "last_push": "2026-11-13"
+      "last_push": "2026-11-13",
+      "license_url": "https://github.com/calcom/cal.diy/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "documenso/documenso",
@@ -483,7 +575,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "DocuSign alternative. Run as service, don't fork.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/documenso/documenso/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "docusealco/docuseal",
@@ -493,7 +587,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Lighter e-signature. Same AGPL rule.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/docusealco/docuseal/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "formbricks/formbricks",
@@ -503,7 +599,9 @@
       "commercial": "verify:custom",
       "note": "Surveys + feedback. AGPL core plus enterprise parts.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/formbricks/formbricks/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "dubinc/dub",
@@ -513,7 +611,9 @@
       "commercial": "verify:custom",
       "note": "Link shortener + affiliate. AGPL per repo docs.",
       "archived": false,
-      "last_push": "2026-10-27"
+      "last_push": "2026-10-27",
+      "license_url": "https://github.com/dubinc/dub.link/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "chatwoot/chatwoot",
@@ -523,7 +623,9 @@
       "commercial": "verify:custom",
       "note": "Support inbox. MIT core, commercial enterprise/ directory.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/chatwoot/chatwoot/blob/develop/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "twentyhq/twenty",
@@ -533,7 +635,9 @@
       "commercial": "verify:custom",
       "note": "CRM. Check the specific license file.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/twentyhq/twenty/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "nocodb/nocodb",
@@ -543,7 +647,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Airtable alternative.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "appsmithorg/appsmith",
@@ -553,7 +659,9 @@
       "commercial": "yes+notice",
       "note": "Retool alternative. Permissive — usable in products.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/appsmithorg/appsmith/blob/release/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "medusajs/medusa",
@@ -563,7 +671,9 @@
       "commercial": "verify:custom",
       "note": "Commerce backend. Verify per-package licenses.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/medusajs/medusa/blob/develop/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "triggerdotdev/trigger.dev",
@@ -573,7 +683,9 @@
       "commercial": "yes+notice",
       "note": "Background jobs and long-running tasks with real DX.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/triggerdotdev/trigger.dev/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "resend/react-email",
@@ -583,7 +695,9 @@
       "commercial": "yes",
       "note": "Transactional email as React components.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/resend/react-email/blob/canary/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "knadh/listmonk",
@@ -593,7 +707,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Self-hosted newsletter engine. Single Go binary.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/knadh/listmonk/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "growthbook/growthbook",
@@ -603,7 +719,9 @@
       "commercial": "yes",
       "note": "A/B testing + flags with a real stats engine.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/growthbook/growthbook/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "vercel/ai",
@@ -613,7 +731,9 @@
       "commercial": "yes+notice",
       "note": "AI SDK: streaming, tools, providers. Default for web AI products.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/vercel/ai/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "firecrawl/firecrawl",
@@ -623,7 +743,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Best web-to-markdown. Run as separate service. Never fork.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/firecrawl/firecrawl/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "browser-use/browser-use",
@@ -633,7 +755,9 @@
       "commercial": "yes",
       "note": "Agentic browser control. MIT = build a product on it.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/browser-use/browser-use/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "microsoft/playwright",
@@ -643,7 +767,9 @@
       "commercial": "yes+notice",
       "note": "Browser automation substrate for testing and scraping.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "adbar/trafilatura",
@@ -653,7 +779,9 @@
       "commercial": "yes+notice",
       "note": "Best article text extraction. License-safe Firecrawl alternative.",
       "archived": false,
-      "last_push": "2026-11-27"
+      "last_push": "2026-11-27",
+      "license_url": "https://github.com/adbar/trafilatura/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "docling-project/docling",
@@ -663,7 +791,9 @@
       "commercial": "yes",
       "note": "PDF/DOCX/PPTX to structured markdown. IBM. Genuinely good.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/docling-project/docling/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "microsoft/markitdown",
@@ -673,7 +803,9 @@
       "commercial": "yes",
       "note": "Anything to markdown.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/microsoft/markitdown/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "yt-dlp/yt-dlp",
@@ -683,7 +815,9 @@
       "commercial": "yes",
       "note": "Video/audio download. Public domain.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "ggerganov/whisper.cpp",
@@ -693,7 +827,9 @@
       "commercial": "yes",
       "note": "Local speech-to-text. No API cost.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "duckdb/duckdb",
@@ -703,7 +839,9 @@
       "commercial": "yes",
       "note": "Analytical SQL on local files. The indie data warehouse.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/duckdb/duckdb/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "pgvector/pgvector",
@@ -713,7 +851,9 @@
       "commercial": "yes",
       "note": "Vector search inside Postgres. No separate vector DB needed under ~5M rows.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/pgvector/pgvector/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "qdrant/qdrant",
@@ -723,7 +863,9 @@
       "commercial": "yes+notice",
       "note": "Dedicated vector DB, self-hostable.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/qdrant/qdrant/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "TryGhost/Ghost",
@@ -733,7 +875,9 @@
       "commercial": "yes",
       "note": "Best open-source publishing platform. Memberships + Stripe built in.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/TryGhost/Ghost/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "coollabsio/coolify",
@@ -743,7 +887,9 @@
       "commercial": "yes+notice",
       "note": "Self-hosted Vercel/Heroku replacement. 200+ one-click services.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/coollabsio/coolify/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "basecamp/kamal",
@@ -753,7 +899,9 @@
       "commercial": "yes",
       "note": "Deploy containers to any VPS.",
       "archived": false,
-      "last_push": "2026-11-18"
+      "last_push": "2026-11-18",
+      "license_url": "https://github.com/basecamp/kamal/blob/main/MIT-LICENSE",
+      "license_path": "MIT-LICENSE"
     },
     {
       "name": "louislam/uptime-kuma",
@@ -763,7 +911,9 @@
       "commercial": "yes",
       "note": "Self-hosted uptime monitoring. Install before you launch.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/louislam/uptime-kuma/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "dgtlmoon/changedetection.io",
@@ -773,7 +923,9 @@
       "commercial": "yes+notice",
       "note": "Watch any page for changes. Foundation for every alerts product.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/dgtlmoon/changedetection.io/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "gitroomhq/postiz-app",
@@ -783,7 +935,9 @@
       "commercial": "verify:custom",
       "note": "Main open-source social scheduler. Self-hostable.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/gitroomhq/postiz-app/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "better-auth/better-auth",
@@ -793,7 +947,9 @@
       "commercial": "yes",
       "note": "TypeScript-first auth. Modern NextAuth replacement.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/better-auth/better-auth/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "boxyhq/jackson",
@@ -803,7 +959,9 @@
       "commercial": "yes+notice",
       "note": "SAML/OIDC bridge. Cheapest path to enterprise SSO.",
       "archived": false,
-      "last_push": "2026-07-27"
+      "last_push": "2026-07-27",
+      "license_url": "https://github.com/ory/polis/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "directus/directus",
@@ -813,7 +971,9 @@
       "commercial": "restricted",
       "note": "Great admin UI. BSL — no competing managed service until change date.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/directus/directus/blob/main/license",
+      "license_path": "license"
     },
     {
       "name": "parse-community/parse-server",
@@ -823,7 +983,9 @@
       "commercial": "yes+notice",
       "note": "Legacy but battle-tested BaaS.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/parse-community/parse-server/blob/alpha/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "nextauthjs/next-auth",
@@ -833,7 +995,9 @@
       "commercial": "yes",
       "note": "Auth.js. OAuth, email and passkey auth for Next.js and friends. ISC — ship it in a paid product.",
       "archived": false,
-      "last_push": "2026-07-22"
+      "last_push": "2026-07-22",
+      "license_url": "https://github.com/nextauthjs/next-auth/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "supertokens/supertokens-core",
@@ -843,7 +1007,9 @@
       "commercial": "verify:custom",
       "note": "Apache-2.0 core with an ee/ folder under a separate enterprise license. Sessions, MFA, SSO, passwordless.",
       "archived": false,
-      "last_push": "2026-11-27"
+      "last_push": "2026-11-27",
+      "license_url": "https://github.com/supertokens/supertokens-core/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "stripe/stripe-node",
@@ -853,7 +1019,9 @@
       "commercial": "yes",
       "note": "Official Stripe Node SDK. MIT — you still pay Stripe processing fees, but the code is yours.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/stripe/stripe-node/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "juspay/hyperswitch",
@@ -863,7 +1031,9 @@
       "commercial": "yes+notice",
       "note": "Open payments switch: route across PSPs, add retries and smart fallbacks. Apache-2.0, keep NOTICE.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/juspay/hyperswitch/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "polarsource/polar",
@@ -873,7 +1043,9 @@
       "commercial": "yes+notice",
       "note": "Merchant-of-record billing and checkout built for developers. Apache-2.0.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/polarsource/polar/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "resend/resend-node",
@@ -883,7 +1055,9 @@
       "commercial": "yes",
       "note": "Transactional email SDK with a clean API. MIT; the sending service is paid.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/resend/resend-node/blob/canary/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "meilisearch/meilisearch",
@@ -893,7 +1067,9 @@
       "commercial": "verify:custom",
       "note": "Fast typo-tolerant search. MIT core, but enterprise features are BUSL-1.1 — check which build you ship.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/meilisearch/meilisearch/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "typesense/typesense",
@@ -903,7 +1079,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Typo-tolerant search engine. GPL-3.0 — keep it a separate service, never link it into your binary.",
       "archived": false,
-      "last_push": "2026-11-27"
+      "last_push": "2026-11-27",
+      "license_url": "https://github.com/typesense/typesense/blob/v31/LICENSE.txt",
+      "license_path": "LICENSE.txt"
     },
     {
       "name": "minio/minio",
@@ -913,7 +1091,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "S3-compatible object storage. AGPL-3.0, and archived in 2026 — check forks such as SeaweedFS or Garage first.",
       "archived": true,
-      "last_push": "2026-04-24"
+      "last_push": "2026-04-24",
+      "license_url": "https://github.com/minio/minio/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "vitest-dev/vitest",
@@ -923,7 +1103,9 @@
       "commercial": "yes",
       "note": "Vite-native test runner with a Jest-compatible API. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "expo/expo",
@@ -933,7 +1115,9 @@
       "commercial": "yes",
       "note": "React Native toolchain and OTA updates. MIT; EAS cloud builds are the paid part.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/expo/expo/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "i18next/i18next",
@@ -943,7 +1127,9 @@
       "commercial": "yes",
       "note": "The de-facto i18n framework for JavaScript. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/i18next/i18next/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "Unleash/unleash",
@@ -953,7 +1139,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Feature flags and progressive rollout. AGPL-3.0 — separate service only.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/Unleash/unleash/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "payloadcms/payload",
@@ -963,7 +1151,9 @@
       "commercial": "yes",
       "note": "Next.js-native headless CMS and admin UI. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/payloadcms/payload/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "strapi/strapi",
@@ -973,7 +1163,9 @@
       "commercial": "verify:custom",
       "note": "MIT community edition; the ee/ folder is under a separate enterprise license. Headless CMS.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/strapi/strapi/blob/develop/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "heyform/heyform",
@@ -983,7 +1175,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Self-hosted form builder with logic and payments. AGPL-3.0 — separate service.",
       "archived": false,
-      "last_push": "2026-11-25"
+      "last_push": "2026-11-25",
+      "license_url": "https://github.com/heyform/heyform/blob/next/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "maplibre/maplibre-gl-js",
@@ -993,7 +1187,9 @@
       "commercial": "yes",
       "note": "Open fork of Mapbox GL JS. BSD-3-Clause (GitHub reports NOASSERTION, the LICENSE.txt is clear).",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt",
+      "license_path": "LICENSE.txt"
     },
     {
       "name": "novuhq/novu",
@@ -1003,7 +1199,9 @@
       "commercial": "verify:custom",
       "note": "Notification infrastructure across email, SMS, push and in-app. MIT core; ee/ is separate.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/novuhq/novu/blob/next/LICENSE-ENTERPRISE",
+      "license_path": "LICENSE-ENTERPRISE"
     },
     {
       "name": "tesseract-ocr/tesseract",
@@ -1013,7 +1211,9 @@
       "commercial": "yes+notice",
       "note": "The standard open-source OCR engine. Apache-2.0 — keep the NOTICE file.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "usebruno/bruno",
@@ -1023,7 +1223,9 @@
       "commercial": "yes",
       "note": "Offline-first API client, a Postman alternative. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/usebruno/bruno/blob/main/license.md",
+      "license_path": "license.md"
     },
     {
       "name": "hoppscotch/hoppscotch",
@@ -1033,7 +1235,9 @@
       "commercial": "yes",
       "note": "API client and collaboration platform. MIT.",
       "archived": false,
-      "last_push": "2026-11-30"
+      "last_push": "2026-11-30",
+      "license_url": "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "saleor/saleor",
@@ -1043,7 +1247,9 @@
       "commercial": "yes",
       "note": "Headless, GraphQL-first e-commerce. BSD-3-Clause.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/saleor/saleor/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "vendure-ecommerce/vendure",
@@ -1053,7 +1259,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Dual-licensed: GPLv3 by default, or a paid Vendure Commercial License. Headless commerce.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/vendurehq/vendure/blob/master/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "zammad/zammad",
@@ -1063,7 +1271,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Helpdesk and ticketing. AGPL-3.0 — run it as a separate service.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/zammad/zammad/blob/develop/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "activepieces/activepieces",
@@ -1073,7 +1283,9 @@
       "commercial": "verify:custom",
       "note": "No-code automation with 200+ integrations. MIT core; ee/ is separate.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/activepieces/activepieces/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "YOURLS/YOURLS",
@@ -1083,7 +1295,9 @@
       "commercial": "yes",
       "note": "Self-hosted URL shortener with stats and an API. MIT.",
       "archived": false,
-      "last_push": "2026-11-29"
+      "last_push": "2026-11-29",
+      "license_url": "https://github.com/YOURLS/YOURLS/blob/master/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "mendableai/firecrawl-mcp-server",
@@ -1093,7 +1307,9 @@
       "commercial": "yes",
       "note": "MCP server for crawling and scraping the web. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "remotion-dev/remotion",
@@ -1103,7 +1319,9 @@
       "commercial": "restricted",
       "note": "React video rendering. Free for individuals and small teams; larger for-profit companies need a paid licence.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md",
+      "license_path": "LICENSE.md"
     },
     {
       "name": "grafana/grafana",
@@ -1113,7 +1331,9 @@
       "commercial": "caution:strong-copyleft",
       "note": "Dashboards and observability. AGPL-3.0 — separate service, or pay for Grafana Cloud.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/grafana/grafana/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "refinedev/refine",
@@ -1123,7 +1343,9 @@
       "commercial": "yes",
       "note": "React framework for admin panels and internal tools. MIT.",
       "archived": false,
-      "last_push": "2026-09-10"
+      "last_push": "2026-09-10",
+      "license_url": "https://github.com/refinedev/refine/blob/main/LICENSE",
+      "license_path": "LICENSE"
     },
     {
       "name": "facebook/docusaurus",
@@ -1133,7 +1355,9 @@
       "commercial": "yes",
       "note": "Static documentation sites from Markdown. MIT.",
       "archived": false,
-      "last_push": "2026-12-01"
+      "last_push": "2026-12-01",
+      "license_url": "https://github.com/meta/docusaurus/blob/main/LICENSE",
+      "license_path": "LICENSE"
     }
   ]
 }

@@ -82,6 +82,8 @@ Cards pad 18/20. Page gutters 20 (16 under 640).
 - Tool page: 1 column to 62ch, facts rail to the right at ≥900px, no card borders —
   the verdict panel is the only bordered block.
 - Checker: single centred column, 640px, input first, result below. No sidebar.
+- Long-form pages (about, method): one 68ch column, no rail, no cards. Prose is
+  the interface; the only rules are the ones that separate sections.
 
 ## Components
 

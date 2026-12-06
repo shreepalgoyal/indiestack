@@ -74,6 +74,8 @@ const rows = source.map((e, i) => {
     note: e.note,
     archived: !!e.archived,
     last_push: e.last_push || null,
+    license_url: e.license_url || null,
+    license_path: e.license_path || null,
     url: "https://github.com/" + e.name
   };
 });

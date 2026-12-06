@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Indie Stack</title>
+<meta name="description" content="Indie Stack is a free, licence-audited catalogue of open-source tools and a checker that answers one question: can you legally charge money for what you built with this?">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://indiestack.dev/about/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Indie Stack">
+<meta property="og:title" content="About Indie Stack">
+<meta property="og:description" content="Who makes it, how it stays honest, and what it is not.">
+<script>
+  try {
+    var t = localStorage.getItem("indie-stack-theme");
+    if (t === "light" || (!t && matchMedia("(prefers-color-scheme: light)").matches)) {
+      document.documentElement.setAttribute("data-theme", t || "light");
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tool.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="../" aria-label="indiestack — home">
+      <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M8 9.5h8M8 13h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+      <span class="brand__text">indie<b>stack</b></span>
+    </a>
+    <nav class="tp-nav" aria-label="Sections">
+      <a class="tab" href="../">Catalogue</a>
+      <a class="tab" href="../check/">Checker</a>
+      <a class="tab" href="../method/">Method</a>
+    </nav>
+    <button class="themebtn" id="themeBtn" type="button" aria-label="Switch theme" title="Toggle light / dark">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="tp" id="main">
+  <nav class="tp-crumb" aria-label="Breadcrumb">
+    <a href="../">Catalogue</a><span aria-hidden="true">/</span>
+    <span aria-current="page">About</span>
+  </nav>
+
+  <header class="tp-hero">
+    <h1>You find out about the licence after you have built on it.</h1>
+    <p class="tp-note">Indie Stack is a free catalogue of <b data-count>112</b> open-source tools and a checker that answers one question: can you legally charge money for what you built with this?</p>
+  </header>
+
+  <div class="doc">
+    <p class="lead">GitHub tells you a repo is “AGPL-3.0”. It does not tell you that shipping it inside your SaaS means publishing your source. That gap is the whole product.</p>
+
+    <h2>What this is</h2>
+    <p>Two things that share one rule engine. A catalogue of <b data-count>112</b> tools, each read by hand and filed under a commercial verdict rather than a licence name. And a checker that takes any GitHub repo or licence id and returns the same verdict: what you can do, what you must do, and what you cannot do if you want to charge money.</p>
+    <p>Both are free. There is no account, no email wall, and the repo lookup runs from your browser straight to GitHub’s public API — no server of ours sits in the middle.</p>
+
+    <h2>Why it exists</h2>
+    <p>There are three ways to answer a licence question today, and all three fail the same person. GitHub gives you a label with no consequence attached. A legal page gives you the actual grant in language written for lawyers. A chatbot gives you a confident answer that is sometimes wrong, and you cannot tell which times.</p>
+    <p>None of them answer the question an indie developer actually has: <em>if I ship this and charge for it, what happens to me?</em> That is a product question, not a legal one, and it has a short answer per licence. This site is that short answer, with the evidence attached.</p>
+
+    <h2>Who makes it</h2>
+    <p>One person — <b data-author>Shreepal Goyal</b>. No company behind it, no sponsors, no affiliate links, no vendor paying for placement in the catalogue. A tool cannot be bought into the list, and a licence verdict cannot be softened by the project that ships under it.</p>
+    <p>That is a deliberate constraint. Licence advice is only worth reading if you believe the person giving it has nothing to gain from the answer.</p>
+
+    <h2>How it stays honest</h2>
+    <ul>
+      <li><b>Every tool page links to the exact LICENSE file</b> that was read — not a guessed <code>/blob/HEAD/LICENSE</code> path, but the file GitHub resolved for that repo.</li>
+      <li><b>Every page carries a date.</b> The catalogue was audited on <b data-audit>—</b>, and the checker warns you when a repo’s licence has changed since that audit.</li>
+      <li><b>We refuse to guess.</b> An unrecognised licence is reported as unknown, not rounded up to the nearest friendly one. A composite grant like “MIT core + enterprise” is not called MIT.</li>
+      <li><b>Corrections are published.</b> If a verdict is wrong, it gets fixed and the fix is visible. Being wrong quietly is the only unrecoverable failure here.</li>
+    </ul>
+
+    <h2>What it is not</h2>
+    <p>It is not legal advice, and reading it does not create a lawyer–client relationship. It is not a dependency scanner: the checker reads the repos you give it, not your transitive tree. And it is not a substitute for reading the licence of the exact version you install — licences change between versions, and the version is what binds you.</p>
+
+    <div class="doc__note">
+      <strong>The free part stays free.</strong> The catalogue, the checker and the tool pages are the reference layer and will not move behind a paywall. The paid product, when it exists, is the compliance pack (a procurement-ready notices file and policy) and the CI check that watches a stack for licence drift. If that never earns a rupee, the reference layer still stands on its own.
+    </div>
+
+    <h2>Corrections and questions</h2>
+    <p>If a licence is wrong, say so — the exact repo, the file, and what it should say. Corrections are the most useful thing you can send. Write to <a data-contact href="mailto:hello@indiestack.dev">hello@indiestack.dev</a>.</p>
+    <p>If you want the reasoning behind a verdict rather than the summary, the <a href="../method/">method page</a> shows the whole chain, including the cases we deliberately refuse to answer.</p>
+  </div>
+
+  <footer class="tp-foot">
+    <p>Informational, not legal advice. Licences change between versions — check the version you install.</p>
+    <p><a href="../">Catalogue</a> · <a href="../check/">Checker</a> · <a href="../method/">Method</a> · <span data-count>112</span> audited tools · <span data-audit>—</span></p>
+  </footer>
+</main>
+
+<script src="../config.js"></script>
+<script src="../data.js"></script>
+<script src="../site.js"></script>
+<script>
+(function () {
+  var btn = document.getElementById("themeBtn");
+  function theme() { return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark"; }
+  function paint() { btn.setAttribute("aria-label", theme() === "light" ? "Switch to dark theme" : "Switch to light theme"); }
+  paint();
+  btn.addEventListener("click", function () {
+    var t = theme() === "light" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem("indie-stack-theme", t); } catch (e) {}
+    paint();
+  });
+})();
+</script>
+</body>
+</html>

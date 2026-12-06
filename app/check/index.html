@@ -98,15 +98,27 @@
 
   <div class="ck-out" id="ckOut" aria-live="polite" hidden></div>
 
+  <form class="ck-mail" data-email-form hidden>
+    <label for="ckMailInput">Tell me when a licence in my stack changes</label>
+    <div class="ck-mail__row">
+      <input id="ckMailInput" type="email" required placeholder="you@company.com" autocomplete="email">
+      <button class="btn btn--primary" type="submit">Notify me</button>
+    </div>
+    <p class="ck-mail__note" data-email-note>One email when a licence you use changes. No newsletter.</p>
+  </form>
+
   <p class="ck-foot">
     Informational, not legal advice. Licences change between versions — check the
     version you actually install. Verdicts use the same rules as the
-    <a href="../">112 audited tools</a> in the catalogue.
+    <a href="../">112 audited tools</a> in the catalogue. Read the
+    <a href="../method/">method</a> or <a href="../about/">about</a>.
   </p>
 </main>
 
+<script src="../config.js"></script>
 <script src="../data.js"></script>
 <script src="../licensing.js"></script>
+<script src="../site.js"></script>
 <script src="check.js"></script>
 </body>
 </html>

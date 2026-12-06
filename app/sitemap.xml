@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://indiestack.dev/</loc></url>
   <url><loc>https://indiestack.dev/check/</loc></url>
+  <url><loc>https://indiestack.dev/about/</loc></url>
+  <url><loc>https://indiestack.dev/method/</loc></url>
   <url><loc>https://indiestack.dev/tool/sindresorhus-awesome/</loc></url>
   <url><loc>https://indiestack.dev/tool/public-apis-public-apis/</loc></url>
   <url><loc>https://indiestack.dev/tool/awesome-selfhosted-awesome-selfhosted/</loc></url>
