@@ -107,7 +107,7 @@ function factRow(label, value, extra) {
 
 function pageFor(e) {
   const g = groupOf(e);
-  const ruling = LIC.ruling(g);
+  const ruling = LIC.isContent(e.license) ? LIC.contentRuling(g, e.license) : LIC.ruling(g);
   const tone = ruling.tone;
   const title = ruling.title;
   const alts = alternativesFor(e);

@@ -1,0 +1,23 @@
+{
+  "name": "indie-stack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A licence-audited catalogue of 112 open-source tools, plus a checker for whether you can legally charge money for what you built with them.",
+  "homepage": "https://indiestack.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreepalgoyal/indiestack.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "./scripts/build-data.sh && node scripts/build-pages.js",
+    "pages": "node scripts/build-pages.js",
+    "check": "node scripts/check-site.js",
+    "check:build": "node scripts/check-site.js --build",
+    "preview": "cd app && python3 -m http.server 4321"
+  }
+}

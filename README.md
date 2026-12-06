@@ -1,5 +1,7 @@
 # Indie Stack
 
+[![check](https://github.com/shreepalgoyal/indiestack/actions/workflows/check.yml/badge.svg)](https://github.com/shreepalgoyal/indiestack/actions/workflows/check.yml)
+
 **Live: [indiestack.pages.dev](https://indiestack.pages.dev)** — a licence-audited catalogue of 112 open-source tools, and a checker that answers one question: *can you legally charge money for what you built with this?*
 
 ![The catalogue: 112 tools, filtered by commercial safety](docs/catalogue.png)
@@ -21,6 +23,8 @@ No framework, no bundler, no dependencies — plain HTML, CSS and JavaScript ser
 | `./scripts/build-data.sh` | `app/data.js`, `catalog.csv` |
 | `node scripts/build-pages.js --base=https://…` | 112 tool pages, `sitemap.xml`, `robots.txt` |
 | `cd app && python3 -m http.server 4321` | local preview |
+| `npm run check` | integrity: links, ids, h1, alt, sitemap, licence consistency |
+| `npm run check:build` | the same, plus "is the committed output still in sync with `catalog.json`" |
 
 Pushing to `main` deploys to Cloudflare Pages. There is no build step on the host: `app/` is committed already generated.
 

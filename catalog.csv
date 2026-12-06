@@ -1,10 +1,10 @@
 name,category,url,license,stars,commercial_use,archived,last_push,notes
 sindresorhus/awesome,directory,https://github.com/sindresorhus/awesome,CC0-1.0,545959,yes,no,2026-09-02,List of lists. CC0 means zero obligations. Best research starting point.
 public-apis/public-apis,directory,https://github.com/public-apis/public-apis,MIT,502446,yes,no,2026-11-30,1400+ free APIs. Raw material for data products.
-awesome-selfhosted/awesome-selfhosted,directory,https://github.com/awesome-selfhosted/awesome-selfhosted,CC-style,342308,yes,no,2026-11-28,"Every self-hostable app. Strict entry rules: 4+ months old, no LLM-generated PRs."
+awesome-selfhosted/awesome-selfhosted,directory,https://github.com/awesome-selfhosted/awesome-selfhosted,CC-BY-SA-3.0,342308,caution:strong-copyleft,no,2026-11-28,Every self-hostable app. The list text is ShareAlike: republish a modified copy and it must stay under the same licence. The tools it links are licensed separately.
 bradtraversy/design-resources-for-developers,directory,https://github.com/bradtraversy/design-resources-for-developers,MIT,67512,yes,no,2026-11-26,Design/UI/stock/font resources.
 goabstract/Awesome-Design-Tools,directory,https://github.com/goabstract/Awesome-Design-Tools,MIT,42089,yes,no,2024-07-28,Design tooling. Stale since 2024.
-mezod/awesome-indie,directory,https://github.com/mezod/awesome-indie,CC-style,12026,yes,no,2024-06-12,"Indie hacker canon: communities, newsletters, revenue stories."
+mezod/awesome-indie,directory,https://github.com/mezod/awesome-indie,CC-BY-SA-3.0,12026,caution:strong-copyleft,no,2024-06-12,"Indie hacker canon: communities, newsletters, revenue stories. ShareAlike applies to the list text, not to what it links to."
 andrew-whitefield/saas-directories-list,directory,https://github.com/andrew-whitefield/saas-directories-list,CC0-1.0,2,yes,no,2026-06-25,320+ SaaS/AI directories A-Z. Cleanest legal bulk source for a submissions product.
 punkpeye/awesome-mcp-servers,directory,https://github.com/punkpeye/awesome-mcp-servers,MIT,98708,yes,no,2026-12-01,Canonical MCP index. ~4400 curated entries.
 nextjs/saas-starter,saas-starter,https://github.com/nextjs/saas-starter,MIT,16285,yes,no,2025-12-11,Vercel's reference. Minimal by design. Last push 2025-12; pins Next canary.
@@ -42,7 +42,7 @@ umami-software/umami,analytics,https://github.com/umami-software/umami,MIT,40523
 plausible/analytics,analytics,https://github.com/plausible/analytics,AGPL-3.0,29983,caution:strong-copyleft,no,2026-12-01,Cleanest dashboard. Run unmodified as a service only. Never fork into your SaaS.
 PostHog/posthog,analytics,https://github.com/PostHog/posthog,MIT core + ee/,41285,verify:custom,no,2026-12-01,Product analytics + replay + flags. Heavy stack (ClickHouse/Kafka). ee/ is proprietary.
 matomo-org/matomo,analytics,https://github.com/matomo-org/matomo,GPL-3.0,22081,caution:strong-copyleft,no,2026-12-01,GA4 replacement. Heatmaps/session replay are paid plugins.
-arp242/goatcounter,analytics,https://github.com/arp242/goatcounter,Open source (EUPL-style),6210,yes,no,2026-09-27,Tiniest analytics setup: one Go binary.
+arp242/goatcounter,analytics,https://github.com/arp242/goatcounter,EUPL-1.2,6210,caution:strong-copyleft,no,2026-09-27,"Tiniest analytics setup: one Go binary. EUPL is copyleft: run it unmodified as a service, but a fork you distribute has to be published."
 n8n-io/n8n,automation,https://github.com/n8n-io/n8n,Sustainable Use License,212771,restricted,no,2026-12-01,Free to use in your business. FORBIDS reselling as a hosted service. Not OSI open source.
 calcom/cal.com,scheduling,https://github.com/calcom/cal.com,MIT,50530,yes,no,2026-11-13,Scheduling. MIT for a whole product category is notable.
 documenso/documenso,docs,https://github.com/documenso/documenso,AGPL-3.0,15972,caution:strong-copyleft,no,2026-12-01,"DocuSign alternative. Run as service, don't fork."
@@ -57,7 +57,7 @@ medusajs/medusa,commerce,https://github.com/medusajs/medusa,MIT core,37552,verif
 triggerdotdev/trigger.dev,jobs,https://github.com/triggerdotdev/trigger.dev,Apache-2.0,16857,yes+notice,no,2026-12-01,Background jobs and long-running tasks with real DX.
 resend/react-email,email,https://github.com/resend/react-email,MIT,20024,yes,no,2026-12-01,Transactional email as React components.
 knadh/listmonk,email,https://github.com/knadh/listmonk,AGPL-3.0,24533,caution:strong-copyleft,no,2026-12-01,Self-hosted newsletter engine. Single Go binary.
-growthbook/growthbook,experiments,https://github.com/growthbook/growthbook,MIT core,8677,yes,no,2026-12-01,A/B testing + flags with a real stats engine.
+growthbook/growthbook,experiments,https://github.com/growthbook/growthbook,MIT (core) + GrowthBook Enterprise,8677,verify:custom,no,2026-12-01,"A/B testing + flags with a real stats engine. MIT core, but everything under /enterprise is the GrowthBook Enterprise License. Read it before shipping."
 vercel/ai,ai-sdk,https://github.com/vercel/ai,Apache-2.0,28320,yes+notice,no,2026-12-01,"AI SDK: streaming, tools, providers. Default for web AI products."
 firecrawl/firecrawl,scraping,https://github.com/firecrawl/firecrawl,AGPL-3.0,214442,caution:strong-copyleft,no,2026-12-01,Best web-to-markdown. Run as separate service. Never fork.
 browser-use/browser-use,scraping,https://github.com/browser-use/browser-use,MIT,122507,yes,no,2026-12-01,Agentic browser control. MIT = build a product on it.
@@ -102,7 +102,7 @@ tesseract-ocr/tesseract,pdf,https://github.com/tesseract-ocr/tesseract,Apache-2.
 usebruno/bruno,devtools,https://github.com/usebruno/bruno,MIT,48689,yes,no,2026-12-01,"Offline-first API client, a Postman alternative. MIT."
 hoppscotch/hoppscotch,devtools,https://github.com/hoppscotch/hoppscotch,MIT,81030,yes,no,2026-11-30,API client and collaboration platform. MIT.
 saleor/saleor,commerce,https://github.com/saleor/saleor,BSD-3-Clause,23624,yes,no,2026-12-01,"Headless, GraphQL-first e-commerce. BSD-3-Clause."
-vendure-ecommerce/vendure,commerce,https://github.com/vendure-ecommerce/vendure,GPL-3.0 / commercial,8630,caution:strong-copyleft,no,2026-12-01,"Dual-licensed: GPLv3 by default, or a paid Vendure Commercial License. Headless commerce."
+vendure-ecommerce/vendure,commerce,https://github.com/vendure-ecommerce/vendure,GPL-3.0,8630,caution:strong-copyleft,no,2026-12-01,"Headless commerce. GPLv3 by default, or a paid Vendure Commercial License — without that agreement you are on GPLv3."
 zammad/zammad,support,https://github.com/zammad/zammad,AGPL-3.0,6163,caution:strong-copyleft,no,2026-12-01,Helpdesk and ticketing. AGPL-3.0 — run it as a separate service.
 activepieces/activepieces,automation,https://github.com/activepieces/activepieces,MIT + EE,25827,verify:custom,no,2026-12-01,No-code automation with 200+ integrations. MIT core; ee/ is separate.
 YOURLS/YOURLS,links,https://github.com/YOURLS/YOURLS,MIT,12330,yes,no,2026-11-29,Self-hosted URL shortener with stats and an API. MIT.

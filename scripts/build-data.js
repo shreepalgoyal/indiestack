@@ -3,11 +3,10 @@
    catalog.json  ->  app/data.js + catalog.csv
    Run through scripts/build-data.sh. No dependencies.
    ============================================================ */
-import fs from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
+const fs = require("node:fs");
+const path = require("node:path");
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.resolve(__dirname, "..");
 const catalogPath = path.join(root, "catalog.json");
 const dataPath = path.join(root, "app", "data.js");
 const csvPath = path.join(root, "catalog.csv");

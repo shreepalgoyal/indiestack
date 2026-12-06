@@ -351,10 +351,47 @@
     };
   }
 
+  /* CC licences are content licences: the obligations attach to the text, not
+     to the code a catalogue entry links to, so "run it as a service" is the
+     wrong instruction for a page of links. */
+  var CONTENT_RULING = {
+    safe: {
+      tone: "safe", title: "Attribution only", short: "Credit the authors",
+      text: "A Creative Commons content licence, not a software licence. Use the list as research, link to it, quote from it — just credit the authors and say whether you changed it.",
+      can: ["Read it and use it as research", "Link to it from a paid product", "Quote from it with credit"],
+      must: ["Credit the authors and link the licence if you republish it", "Say whether you changed it"],
+      cannot: ["Sell a modified copy under a closed licence", "Use their name to endorse your product"]
+    },
+    pd: {
+      tone: "safe", title: "No conditions", short: "Use it freely",
+      text: "A public-domain dedication (CC0). There is nothing to comply with: no attribution, no share-alike.",
+      can: ["Use it for anything, commercial or not", "Republish or remix it without credit"],
+      must: ["Nothing"],
+      cannot: ["Use the authors' names to endorse your product"]
+    },
+    copy: {
+      tone: "copy", title: "Share-alike on the text", short: "Credit it, share any copy",
+      text: "This is a curated list, not software. You can read it, quote from it and link to it freely; a modified copy you republish has to carry the same licence.",
+      can: ["Read it and use it as research", "Link to it from a paid product", "Quote from it with credit"],
+      must: ["Credit the authors and link the licence if you republish it", "Licence any modified copy under the same terms"],
+      cannot: ["Republish a modified copy under a closed licence"]
+    }
+  };
+
+  function isContent(id) {
+    return /^(?:cc0|cc[- ]by|creative commons)/i.test(String(id == null ? "" : id).trim());
+  }
+
+  function contentRuling(group, id) {
+    var k = String(id == null ? "" : id).trim();
+    if (/^cc0/i.test(k)) return CONTENT_RULING.pd;
+    return CONTENT_RULING[group] || RULING[group];
+  }
+
   function judge(id) {
     var family = familyOf(id);
     var group = FAMILY_TO_GROUP[family] || "verify";
-    var r = RULING[group];
+    var r = isContent(id) ? contentRuling(group, id) : RULING[group];
     return {
       id: String(id == null ? "" : id),
       family: family,
@@ -374,6 +411,8 @@
     GROUPS: GROUPS,
     RULING: RULING,
     familyOf: familyOf,
+    isContent: isContent,
+    contentRuling: contentRuling,
     judge: judge,
     ids: ids,
     detect: detect,

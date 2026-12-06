@@ -1,0 +1,33 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Node 20 LTS on purpose: the repo has no dependencies and must build on a
+      # plain runtime, not just whatever version happened to be on a laptop.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Syntax
+        run: |
+          for f in app/app.js app/check/check.js app/licensing.js app/site.js app/config.js \
+                   scripts/build-data.js scripts/build-pages.js scripts/check-site.js; do
+            node --check "$f"
+          done
+
+      # Fails on: broken internal links, a licence verdict that understates the
+      # obligations, a tool page missing from the sitemap, duplicate ids, a page
+      # without exactly one h1, an img without alt, and — the one that bites —
+      # committed output that no longer matches catalog.json.
+      - name: Integrity and generated files in sync
+        run: node scripts/check-site.js --build
