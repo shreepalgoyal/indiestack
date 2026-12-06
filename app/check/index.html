@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("indie-stack-theme");
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  })();
+</script>
+<title>Licence checker — can you ship this repo in a paid product?</title>
+<meta name="description" content="Paste a GitHub repo or an SPDX licence id and get a plain-English commercial verdict: what you can ship, what you must keep, and what you cannot do.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230d0d12'/%3E%3Cpath d='M7 8h10M7 12h10M7 16h6' stroke='%236ee7a8' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tool.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="../" aria-label="indiestack — home">
+      <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M7.5 8.2h9M7.5 12h9M7.5 15.8h5.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__text">indie<span class="brand__thin">stack</span></span>
+    </a>
+    <nav class="tp-nav" aria-label="Sections">
+      <a class="tab" href="../">Catalogue</a>
+      <a class="tab is-active" href="./" aria-current="page">Checker</a>
+    </nav>
+    <button class="themebtn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Toggle light / dark">
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</div>
+
+<main class="ck" id="main">
+
+  <h1>Can you ship this in a paid product?</h1>
+  <p class="ck-lede">
+    Paste a GitHub repo, or type a licence id like <code>AGPL-3.0</code>. You get the
+    obligations in plain English — no signup, no email, no server of ours involved.
+  </p>
+
+  <div class="ck-mode" role="group" aria-label="Input mode">
+    <button type="button" data-mode="one" class="is-on" aria-pressed="true">One repo</button>
+    <button type="button" data-mode="list" aria-pressed="false">A whole stack</button>
+  </div>
+
+  <form class="ck-form" id="ckForm" autocomplete="off">
+    <div class="ck-field">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <label class="sr-only" for="ckInput">GitHub repo or licence id</label>
+      <input id="ckInput" type="text" placeholder="owner/repo or AGPL-3.0" spellcheck="false" autocapitalize="off" list="ckLicences">
+      <datalist id="ckLicences"></datalist>
+      <button class="btn btn--primary" type="submit">Check</button>
+    </div>
+    <div class="ck-list" id="ckList" hidden>
+      <label class="sr-only" for="ckListInput">One repo per line</label>
+      <textarea id="ckListInput" rows="7" spellcheck="false" autocapitalize="off"
+        placeholder="calcom/cal.com&#10;supabase/supabase&#10;n8n-io/n8n&#10;twentyhq/twenty"></textarea>
+      <div class="ck-list__foot">
+        <span class="ck-list__count" id="ckListCount">0 repos</span>
+        <button class="btn btn--primary" type="submit">Check the list</button>
+      </div>
+    </div>
+  </form>
+  <p class="ck-hint" id="ckHint">
+    A pasted <code>github.com</code> URL works too. Repo lookups read GitHub’s public
+    API from your browser; a licence id is answered instantly and offline. When GitHub
+    cannot name a licence, we read the LICENSE file and match its text — 139 ids and
+    the spellings people actually type.
+  </p>
+
+  <div class="ck-eg">
+    <span class="ck-eg__label">Try</span>
+    <button type="button" data-eg="calcom/cal.com">calcom/cal.com</button>
+    <button type="button" data-eg="supabase/supabase">supabase/supabase</button>
+    <button type="button" data-eg="shadcn-ui/ui">shadcn-ui/ui</button>
+    <button type="button" data-eg="AGPL-3.0">AGPL-3.0</button>
+    <button type="button" data-eg="BUSL-1.1">BUSL-1.1</button>
+    <button type="button" data-eg="MPL-2.0">MPL-2.0</button>
+  </div>
+
+  <div class="ck-out" id="ckOut" aria-live="polite" hidden></div>
+
+  <p class="ck-foot">
+    Informational, not legal advice. Licences change between versions — check the
+    version you actually install. Verdicts use the same rules as the
+    <a href="../">112 audited tools</a> in the catalogue.
+  </p>
+</main>
+
+<script src="../data.js"></script>
+<script src="../licensing.js"></script>
+<script src="check.js"></script>
+</body>
+</html>

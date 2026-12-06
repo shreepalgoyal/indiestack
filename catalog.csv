@@ -1,0 +1,113 @@
+name,category,url,license,stars,commercial_use,archived,last_push,notes
+sindresorhus/awesome,directory,https://github.com/sindresorhus/awesome,CC0-1.0,545959,yes,no,2026-09-02,List of lists. CC0 means zero obligations. Best research starting point.
+public-apis/public-apis,directory,https://github.com/public-apis/public-apis,MIT,502446,yes,no,2026-11-30,1400+ free APIs. Raw material for data products.
+awesome-selfhosted/awesome-selfhosted,directory,https://github.com/awesome-selfhosted/awesome-selfhosted,CC-style,342308,yes,no,2026-11-28,"Every self-hostable app. Strict entry rules: 4+ months old, no LLM-generated PRs."
+bradtraversy/design-resources-for-developers,directory,https://github.com/bradtraversy/design-resources-for-developers,MIT,67512,yes,no,2026-11-26,Design/UI/stock/font resources.
+goabstract/Awesome-Design-Tools,directory,https://github.com/goabstract/Awesome-Design-Tools,MIT,42089,yes,no,2024-07-28,Design tooling. Stale since 2024.
+mezod/awesome-indie,directory,https://github.com/mezod/awesome-indie,CC-style,12026,yes,no,2024-06-12,"Indie hacker canon: communities, newsletters, revenue stories."
+andrew-whitefield/saas-directories-list,directory,https://github.com/andrew-whitefield/saas-directories-list,CC0-1.0,2,yes,no,2026-06-25,320+ SaaS/AI directories A-Z. Cleanest legal bulk source for a submissions product.
+punkpeye/awesome-mcp-servers,directory,https://github.com/punkpeye/awesome-mcp-servers,MIT,98708,yes,no,2026-12-01,Canonical MCP index. ~4400 curated entries.
+nextjs/saas-starter,saas-starter,https://github.com/nextjs/saas-starter,MIT,16285,yes,no,2025-12-11,Vercel's reference. Minimal by design. Last push 2025-12; pins Next canary.
+ixartz/SaaS-Boilerplate,saas-starter,https://github.com/ixartz/SaaS-Boilerplate,MIT,7500,yes,no,2026-12-01,"Most complete free starter: multi-tenancy, RBAC, Clerk, i18n, Playwright."
+boxyhq/saas-starter-kit,saas-starter,https://github.com/boxyhq/saas-starter-kit,Apache-2.0,4972,yes+notice,no,2026-07-20,Only major free starter with SAML SSO + directory sync. Keep NOTICE file.
+mickasmt/next-saas-stripe-starter,saas-starter,https://github.com/mickasmt/next-saas-stripe-starter,MIT,3018,yes,no,2026-09-28,Auth.js v5 + Prisma + Neon + Stripe + Resend. Cleanest default look.
+async-labs/saas,saas-starter,https://github.com/async-labs/saas,MIT,4535,yes,no,2025-03-21,MongoDB/MUI stack. Older but solid. Last push 2025-03.
+advantailabs/kostra-boilerplate,saas-starter,https://github.com/advantailabs/kostra-boilerplate,NOASSERTION,30,verify:custom,no,2026-10-21,Only free starter with usage-based/credit billing. README says MIT but GitHub cannot match text.
+vercel/nextjs-subscription-payments,saas-starter,https://github.com/vercel/nextjs-subscription-payments,MIT,7700,yes,yes,2025-01-23,"ARCHIVED 2025. Read it, don't build on it."
+anthropics/skills,ai-skills,https://github.com/anthropics/skills,per-skill,203219,verify:custom,no,2026-12-01,Anthropic's skill library. Many Apache-2.0 but license varies PER SKILL. Check folders.
+obra/superpowers,ai-skills,https://github.com/obra/superpowers,MIT,330510,yes,no,2026-11-28,Plan-first development methodology as skills. Highest-signal repo in category.
+hesreallyhim/awesome-claude-code,ai-skills,https://github.com/hesreallyhim/awesome-claude-code,NOASSERTION,59182,verify:custom,no,2026-12-01,Commands/hooks/workflows index. Read LICENSE.
+wshobson/agents,ai-skills,https://github.com/wshobson/agents,MIT,43113,yes,no,2026-11-30,80+ subagent definitions.
+vercel-labs/skills,ai-skills,https://github.com/vercel-labs/skills,MIT,41619,yes,no,2026-12-01,The npx skills installer. Use to pull anything else.
+VoltAgent/awesome-agent-skills,ai-skills,https://github.com/VoltAgent/awesome-agent-skills,MIT,37697,yes,no,2026-11-29,"1000+ curated skills, explicitly not mass-generated."
+davila7/claude-code-templates,ai-skills,https://github.com/davila7/claude-code-templates,MIT,34645,yes,no,2026-12-01,Templates + CLI.
+alirezarezvani/claude-skills,ai-skills,https://github.com/alirezarezvani/claude-skills,MIT,30773,yes,no,2026-12-01,"400+ skills across engineering, marketing, finance, C-suite. 824 stdlib Python tools."
+EthicalML/agent-skills-marketplace,ai-skills,https://github.com/EthicalML/agent-skills-marketplace,Apache-2.0,3,yes+notice,no,2026-11-28,Institute-maintained. Installs into Claude Code AND Copilot CLI.
+modelcontextprotocol/servers,ai-mcp,https://github.com/modelcontextprotocol/servers,MIT (per-server varies),92422,verify:custom,no,2026-11-30,First-party reference servers. Check each server folder.
+shadcn-ui/ui,ui,https://github.com/shadcn-ui/ui,MIT,129667,yes,no,2026-12-01,Copy-paste React components you own as source. The default base for paid UI products.
+tailwindlabs/tailwindcss,ui,https://github.com/tailwindlabs/tailwindcss,MIT,99059,yes,no,2026-11-27,Styling substrate. Committed to staying MIT.
+saadeghi/daisyui,ui,https://github.com/saadeghi/daisyui,MIT,43067,yes,no,2026-11-26,Semantic class names + 35 themes.
+heroui-inc/heroui,ui,https://github.com/heroui-inc/heroui,Apache-2.0,31344,yes+notice,no,2026-11-30,Accessible React components on React Aria + Tailwind v4. Formerly NextUI.
+magicuidesign/magicui,ui,https://github.com/magicuidesign/magicui,MIT,23778,yes,no,2026-12-01,Animated landing sections. The premium-feel shortcut.
+assistant-ui/assistant-ui,ui,https://github.com/assistant-ui/assistant-ui,MIT,13499,yes,no,2026-12-01,Chat UI primitives for AI products.
+tremorlabs/tremor,ui,https://github.com/tremorlabs/tremor,Apache-2.0,3752,yes+notice,no,2025-10-10,Dashboard charts and KPI cards. Last push 2025-10.
+steven-tey/precedent,ui,https://github.com/steven-tey/precedent,MIT,5116,yes,no,2024-10-02,Aesthetic Next.js starter. Last push 2024. Steal the taste.
+lucide-icons/lucide,icons,https://github.com/lucide-icons/lucide,ISC,26192,yes,no,2026-12-01,2000+ icons. ISC = zero friction. Safest asset category to bundle.
+tabler/tabler-icons,icons,https://github.com/tabler/tabler-icons,MIT,22898,yes,no,2026-12-01,6000+ icons on one grid. Best for dense dashboards.
+supabase/supabase,backend,https://github.com/supabase/supabase,Apache-2.0,115731,yes+notice,no,2026-12-01,Postgres + auth + storage + realtime. Default backend. Standard Postgres = no lock-in.
+appwrite/appwrite,backend,https://github.com/appwrite/appwrite,BSD-3-Clause,58720,yes+notice,no,2026-12-01,"All-in-one BaaS, best for web+mobile. Own API over MariaDB."
+pocketbase/pocketbase,backend,https://github.com/pocketbase/pocketbase,MIT,61615,yes,yes,2026-10-26,Single binary + SQLite. WARNING: repo archived 2026-10. Check maintenance.
+nhost/nhost,backend,https://github.com/nhost/nhost,MIT,9399,yes,no,2026-12-01,Postgres + Hasura GraphQL + auth + storage.
+umami-software/umami,analytics,https://github.com/umami-software/umami,MIT,40523,yes,no,2026-12-01,Lightest analytics. MIT means no AGPL concern. Start here.
+plausible/analytics,analytics,https://github.com/plausible/analytics,AGPL-3.0,29983,caution:strong-copyleft,no,2026-12-01,Cleanest dashboard. Run unmodified as a service only. Never fork into your SaaS.
+PostHog/posthog,analytics,https://github.com/PostHog/posthog,MIT core + ee/,41285,verify:custom,no,2026-12-01,Product analytics + replay + flags. Heavy stack (ClickHouse/Kafka). ee/ is proprietary.
+matomo-org/matomo,analytics,https://github.com/matomo-org/matomo,GPL-3.0,22081,caution:strong-copyleft,no,2026-12-01,GA4 replacement. Heatmaps/session replay are paid plugins.
+arp242/goatcounter,analytics,https://github.com/arp242/goatcounter,Open source (EUPL-style),6210,yes,no,2026-09-27,Tiniest analytics setup: one Go binary.
+n8n-io/n8n,automation,https://github.com/n8n-io/n8n,Sustainable Use License,212771,restricted,no,2026-12-01,Free to use in your business. FORBIDS reselling as a hosted service. Not OSI open source.
+calcom/cal.com,scheduling,https://github.com/calcom/cal.com,MIT,50530,yes,no,2026-11-13,Scheduling. MIT for a whole product category is notable.
+documenso/documenso,docs,https://github.com/documenso/documenso,AGPL-3.0,15972,caution:strong-copyleft,no,2026-12-01,"DocuSign alternative. Run as service, don't fork."
+docusealco/docuseal,docs,https://github.com/docusealco/docuseal,AGPL-3.0,19210,caution:strong-copyleft,no,2026-11-30,Lighter e-signature. Same AGPL rule.
+formbricks/formbricks,surveys,https://github.com/formbricks/formbricks,AGPL core,13325,verify:custom,no,2026-12-01,Surveys + feedback. AGPL core plus enterprise parts.
+dubinc/dub,links,https://github.com/dubinc/dub,AGPL-3.0,25251,verify:custom,no,2026-10-27,Link shortener + affiliate. AGPL per repo docs.
+chatwoot/chatwoot,support,https://github.com/chatwoot/chatwoot,MIT core + enterprise/,40883,verify:custom,no,2026-12-01,"Support inbox. MIT core, commercial enterprise/ directory."
+twentyhq/twenty,crm,https://github.com/twentyhq/twenty,AGPL + commercial,61768,verify:custom,no,2026-12-01,CRM. Check the specific license file.
+nocodb/nocodb,internal-tools,https://github.com/nocodb/nocodb,AGPL-3.0,65667,caution:strong-copyleft,no,2026-12-01,Airtable alternative.
+appsmithorg/appsmith,internal-tools,https://github.com/appsmithorg/appsmith,Apache-2.0,41335,yes+notice,no,2026-12-01,Retool alternative. Permissive — usable in products.
+medusajs/medusa,commerce,https://github.com/medusajs/medusa,MIT core,37552,verify:custom,no,2026-12-01,Commerce backend. Verify per-package licenses.
+triggerdotdev/trigger.dev,jobs,https://github.com/triggerdotdev/trigger.dev,Apache-2.0,16857,yes+notice,no,2026-12-01,Background jobs and long-running tasks with real DX.
+resend/react-email,email,https://github.com/resend/react-email,MIT,20024,yes,no,2026-12-01,Transactional email as React components.
+knadh/listmonk,email,https://github.com/knadh/listmonk,AGPL-3.0,24533,caution:strong-copyleft,no,2026-12-01,Self-hosted newsletter engine. Single Go binary.
+growthbook/growthbook,experiments,https://github.com/growthbook/growthbook,MIT core,8677,yes,no,2026-12-01,A/B testing + flags with a real stats engine.
+vercel/ai,ai-sdk,https://github.com/vercel/ai,Apache-2.0,28320,yes+notice,no,2026-12-01,"AI SDK: streaming, tools, providers. Default for web AI products."
+firecrawl/firecrawl,scraping,https://github.com/firecrawl/firecrawl,AGPL-3.0,214442,caution:strong-copyleft,no,2026-12-01,Best web-to-markdown. Run as separate service. Never fork.
+browser-use/browser-use,scraping,https://github.com/browser-use/browser-use,MIT,122507,yes,no,2026-12-01,Agentic browser control. MIT = build a product on it.
+microsoft/playwright,scraping,https://github.com/microsoft/playwright,Apache-2.0,101523,yes+notice,no,2026-12-01,Browser automation substrate for testing and scraping.
+adbar/trafilatura,scraping,https://github.com/adbar/trafilatura,Apache-2.0,7273,yes+notice,no,2026-11-27,Best article text extraction. License-safe Firecrawl alternative.
+docling-project/docling,data,https://github.com/docling-project/docling,MIT,71281,yes,no,2026-12-01,PDF/DOCX/PPTX to structured markdown. IBM. Genuinely good.
+microsoft/markitdown,data,https://github.com/microsoft/markitdown,MIT,199310,yes,no,2026-12-01,Anything to markdown.
+yt-dlp/yt-dlp,media,https://github.com/yt-dlp/yt-dlp,Unlicense,212164,yes,no,2026-12-01,Video/audio download. Public domain.
+ggerganov/whisper.cpp,media,https://github.com/ggerganov/whisper.cpp,MIT,55757,yes,no,2026-12-01,Local speech-to-text. No API cost.
+duckdb/duckdb,data,https://github.com/duckdb/duckdb,MIT,43584,yes,no,2026-12-01,Analytical SQL on local files. The indie data warehouse.
+pgvector/pgvector,data,https://github.com/pgvector/pgvector,PostgreSQL,23892,yes,no,2026-11-30,Vector search inside Postgres. No separate vector DB needed under ~5M rows.
+qdrant/qdrant,data,https://github.com/qdrant/qdrant,Apache-2.0,35842,yes+notice,no,2026-12-01,"Dedicated vector DB, self-hostable."
+TryGhost/Ghost,publishing,https://github.com/TryGhost/Ghost,MIT,55967,yes,no,2026-12-01,Best open-source publishing platform. Memberships + Stripe built in.
+coollabsio/coolify,deploy,https://github.com/coollabsio/coolify,Apache-2.0,67465,yes+notice,no,2026-12-01,Self-hosted Vercel/Heroku replacement. 200+ one-click services.
+basecamp/kamal,deploy,https://github.com/basecamp/kamal,MIT,14776,yes,no,2026-11-18,Deploy containers to any VPS.
+louislam/uptime-kuma,monitoring,https://github.com/louislam/uptime-kuma,MIT,95100,yes,no,2026-12-01,Self-hosted uptime monitoring. Install before you launch.
+dgtlmoon/changedetection.io,monitoring,https://github.com/dgtlmoon/changedetection.io,Apache-2.0,36174,yes+notice,no,2026-12-01,Watch any page for changes. Foundation for every alerts product.
+gitroomhq/postiz-app,social,https://github.com/gitroomhq/postiz-app,AGPL-3.0,42821,verify:custom,no,2026-12-01,Main open-source social scheduler. Self-hostable.
+better-auth/better-auth,auth,https://github.com/better-auth/better-auth,MIT,30954,yes,no,2026-12-01,TypeScript-first auth. Modern NextAuth replacement.
+boxyhq/jackson,auth,https://github.com/boxyhq/jackson,Apache-2.0,2270,yes+notice,no,2026-07-27,SAML/OIDC bridge. Cheapest path to enterprise SSO.
+directus/directus,backend,https://github.com/directus/directus,BSL-1.1,38791,restricted,no,2026-12-01,Great admin UI. BSL — no competing managed service until change date.
+parse-community/parse-server,backend,https://github.com/parse-community/parse-server,Apache-2.0,21398,yes+notice,no,2026-12-01,Legacy but battle-tested BaaS.
+nextauthjs/next-auth,auth,https://github.com/nextauthjs/next-auth,ISC,28390,yes,no,2026-07-22,"Auth.js. OAuth, email and passkey auth for Next.js and friends. ISC — ship it in a paid product."
+supertokens/supertokens-core,auth,https://github.com/supertokens/supertokens-core,Apache-2.0 + EE,15342,verify:custom,no,2026-11-27,"Apache-2.0 core with an ee/ folder under a separate enterprise license. Sessions, MFA, SSO, passwordless."
+stripe/stripe-node,payments,https://github.com/stripe/stripe-node,MIT,4585,yes,no,2026-12-01,"Official Stripe Node SDK. MIT — you still pay Stripe processing fees, but the code is yours."
+juspay/hyperswitch,payments,https://github.com/juspay/hyperswitch,Apache-2.0,45957,yes+notice,no,2026-12-01,"Open payments switch: route across PSPs, add retries and smart fallbacks. Apache-2.0, keep NOTICE."
+polarsource/polar,payments,https://github.com/polarsource/polar,Apache-2.0,10526,yes+notice,no,2026-12-01,Merchant-of-record billing and checkout built for developers. Apache-2.0.
+resend/resend-node,email,https://github.com/resend/resend-node,MIT,987,yes,no,2026-12-01,Transactional email SDK with a clean API. MIT; the sending service is paid.
+meilisearch/meilisearch,search,https://github.com/meilisearch/meilisearch,MIT + BUSL-1.1,60077,verify:custom,no,2026-12-01,"Fast typo-tolerant search. MIT core, but enterprise features are BUSL-1.1 — check which build you ship."
+typesense/typesense,search,https://github.com/typesense/typesense,GPL-3.0,27197,caution:strong-copyleft,no,2026-11-27,"Typo-tolerant search engine. GPL-3.0 — keep it a separate service, never link it into your binary."
+minio/minio,storage,https://github.com/minio/minio,AGPL-3.0,61286,caution:strong-copyleft,yes,2026-04-24,"S3-compatible object storage. AGPL-3.0, and archived in 2026 — check forks such as SeaweedFS or Garage first."
+vitest-dev/vitest,testing,https://github.com/vitest-dev/vitest,MIT,17579,yes,no,2026-12-01,Vite-native test runner with a Jest-compatible API. MIT.
+expo/expo,mobile,https://github.com/expo/expo,MIT,53918,yes,no,2026-12-01,React Native toolchain and OTA updates. MIT; EAS cloud builds are the paid part.
+i18next/i18next,i18n,https://github.com/i18next/i18next,MIT,8671,yes,no,2026-12-01,The de-facto i18n framework for JavaScript. MIT.
+Unleash/unleash,flags,https://github.com/Unleash/unleash,AGPL-3.0,14350,caution:strong-copyleft,no,2026-12-01,Feature flags and progressive rollout. AGPL-3.0 — separate service only.
+payloadcms/payload,cms,https://github.com/payloadcms/payload,MIT,46084,yes,no,2026-12-01,Next.js-native headless CMS and admin UI. MIT.
+strapi/strapi,cms,https://github.com/strapi/strapi,MIT + EE,73620,verify:custom,no,2026-12-01,MIT community edition; the ee/ folder is under a separate enterprise license. Headless CMS.
+heyform/heyform,forms,https://github.com/heyform/heyform,AGPL-3.0,9091,caution:strong-copyleft,no,2026-11-25,Self-hosted form builder with logic and payments. AGPL-3.0 — separate service.
+maplibre/maplibre-gl-js,maps,https://github.com/maplibre/maplibre-gl-js,BSD-3-Clause,12231,yes,no,2026-12-01,"Open fork of Mapbox GL JS. BSD-3-Clause (GitHub reports NOASSERTION, the LICENSE.txt is clear)."
+novuhq/novu,notifications,https://github.com/novuhq/novu,MIT + EE,40451,verify:custom,no,2026-12-01,"Notification infrastructure across email, SMS, push and in-app. MIT core; ee/ is separate."
+tesseract-ocr/tesseract,pdf,https://github.com/tesseract-ocr/tesseract,Apache-2.0,77747,yes+notice,no,2026-11-30,The standard open-source OCR engine. Apache-2.0 — keep the NOTICE file.
+usebruno/bruno,devtools,https://github.com/usebruno/bruno,MIT,48689,yes,no,2026-12-01,"Offline-first API client, a Postman alternative. MIT."
+hoppscotch/hoppscotch,devtools,https://github.com/hoppscotch/hoppscotch,MIT,81030,yes,no,2026-11-30,API client and collaboration platform. MIT.
+saleor/saleor,commerce,https://github.com/saleor/saleor,BSD-3-Clause,23624,yes,no,2026-12-01,"Headless, GraphQL-first e-commerce. BSD-3-Clause."
+vendure-ecommerce/vendure,commerce,https://github.com/vendure-ecommerce/vendure,GPL-3.0 / commercial,8630,caution:strong-copyleft,no,2026-12-01,"Dual-licensed: GPLv3 by default, or a paid Vendure Commercial License. Headless commerce."
+zammad/zammad,support,https://github.com/zammad/zammad,AGPL-3.0,6163,caution:strong-copyleft,no,2026-12-01,Helpdesk and ticketing. AGPL-3.0 — run it as a separate service.
+activepieces/activepieces,automation,https://github.com/activepieces/activepieces,MIT + EE,25827,verify:custom,no,2026-12-01,No-code automation with 200+ integrations. MIT core; ee/ is separate.
+YOURLS/YOURLS,links,https://github.com/YOURLS/YOURLS,MIT,12330,yes,no,2026-11-29,Self-hosted URL shortener with stats and an API. MIT.
+mendableai/firecrawl-mcp-server,ai-mcp,https://github.com/mendableai/firecrawl-mcp-server,MIT,7965,yes,no,2026-12-01,MCP server for crawling and scraping the web. MIT.
+remotion-dev/remotion,video,https://github.com/remotion-dev/remotion,Remotion License,77048,restricted,no,2026-12-01,React video rendering. Free for individuals and small teams; larger for-profit companies need a paid licence.
+grafana/grafana,monitoring,https://github.com/grafana/grafana,AGPL-3.0,78387,caution:strong-copyleft,no,2026-12-01,"Dashboards and observability. AGPL-3.0 — separate service, or pay for Grafana Cloud."
+refinedev/refine,internal-tools,https://github.com/refinedev/refine,MIT,36094,yes,no,2026-09-10,React framework for admin panels and internal tools. MIT.
+facebook/docusaurus,docs,https://github.com/facebook/docusaurus,MIT,66821,yes,no,2026-12-01,Static documentation sites from Markdown. MIT.

@@ -1,0 +1,1139 @@
+{
+  "_meta": {
+    "generated": "2026-12-02",
+    "method": "GitHub REST API /repos/{owner}/{repo} for license.spdx_id, stargazers_count, archived and pushed_at; repos GitHub reports as NOASSERTION were checked against their LICENSE files.",
+    "commercial_values": {
+      "yes": "Permissive (MIT/ISC/BSD/CC0). Ship freely, keep notices.",
+      "yes+notice": "Apache-2.0. Ship freely, keep LICENSE + NOTICE, mark changed files.",
+      "caution:strong-copyleft": "GPL/AGPL. Run unmodified as a separate service. Never fork into your SaaS.",
+      "caution:weak-copyleft": "MPL/LGPL. Obligations scoped to their files only.",
+      "verify:custom": "NOASSERTION or dual license. Open the LICENSE file before commercial use.",
+      "restricted": "BSL/SSPL/SUL/FSL. Not open source. Read the use grant."
+    },
+    "disclaimer": "Informational, not legal advice. Licenses change between versions; re-audit before shipping.",
+    "note": "Mixed-licence repos show a composite label (e.g. \"MIT + EE\") because the open core and the enterprise folder carry different terms. verify:custom means read the terms before commercial use.",
+    "refreshed": "2026-12-02"
+  },
+  "entries": [
+    {
+      "name": "sindresorhus/awesome",
+      "category": "directory",
+      "license": "CC0-1.0",
+      "stars": 545959,
+      "commercial": "yes",
+      "note": "List of lists. CC0 means zero obligations. Best research starting point.",
+      "archived": false,
+      "last_push": "2026-09-02"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "category": "directory",
+      "license": "MIT",
+      "stars": 502446,
+      "commercial": "yes",
+      "note": "1400+ free APIs. Raw material for data products.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "category": "directory",
+      "license": "CC-style",
+      "stars": 342308,
+      "commercial": "yes",
+      "note": "Every self-hostable app. Strict entry rules: 4+ months old, no LLM-generated PRs.",
+      "archived": false,
+      "last_push": "2026-11-28"
+    },
+    {
+      "name": "bradtraversy/design-resources-for-developers",
+      "category": "directory",
+      "license": "MIT",
+      "stars": 67512,
+      "commercial": "yes",
+      "note": "Design/UI/stock/font resources.",
+      "archived": false,
+      "last_push": "2026-11-26"
+    },
+    {
+      "name": "goabstract/Awesome-Design-Tools",
+      "category": "directory",
+      "license": "MIT",
+      "stars": 42089,
+      "commercial": "yes",
+      "note": "Design tooling. Stale since 2024.",
+      "archived": false,
+      "last_push": "2024-07-28"
+    },
+    {
+      "name": "mezod/awesome-indie",
+      "category": "directory",
+      "license": "CC-style",
+      "stars": 12026,
+      "commercial": "yes",
+      "note": "Indie hacker canon: communities, newsletters, revenue stories.",
+      "archived": false,
+      "last_push": "2024-06-12"
+    },
+    {
+      "name": "andrew-whitefield/saas-directories-list",
+      "category": "directory",
+      "license": "CC0-1.0",
+      "stars": 2,
+      "commercial": "yes",
+      "note": "320+ SaaS/AI directories A-Z. Cleanest legal bulk source for a submissions product.",
+      "archived": false,
+      "last_push": "2026-06-25"
+    },
+    {
+      "name": "punkpeye/awesome-mcp-servers",
+      "category": "directory",
+      "license": "MIT",
+      "stars": 98708,
+      "commercial": "yes",
+      "note": "Canonical MCP index. ~4400 curated entries.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "nextjs/saas-starter",
+      "category": "saas-starter",
+      "license": "MIT",
+      "stars": 16285,
+      "archived": false,
+      "last_push": "2025-12-11",
+      "commercial": "yes",
+      "note": "Vercel's reference. Minimal by design. Last push 2025-12; pins Next canary."
+    },
+    {
+      "name": "ixartz/SaaS-Boilerplate",
+      "category": "saas-starter",
+      "license": "MIT",
+      "stars": 7500,
+      "archived": false,
+      "last_push": "2026-12-01",
+      "commercial": "yes",
+      "note": "Most complete free starter: multi-tenancy, RBAC, Clerk, i18n, Playwright."
+    },
+    {
+      "name": "boxyhq/saas-starter-kit",
+      "category": "saas-starter",
+      "license": "Apache-2.0",
+      "stars": 4972,
+      "archived": false,
+      "last_push": "2026-07-20",
+      "commercial": "yes+notice",
+      "note": "Only major free starter with SAML SSO + directory sync. Keep NOTICE file."
+    },
+    {
+      "name": "mickasmt/next-saas-stripe-starter",
+      "category": "saas-starter",
+      "license": "MIT",
+      "stars": 3018,
+      "archived": false,
+      "last_push": "2026-09-28",
+      "commercial": "yes",
+      "note": "Auth.js v5 + Prisma + Neon + Stripe + Resend. Cleanest default look."
+    },
+    {
+      "name": "async-labs/saas",
+      "category": "saas-starter",
+      "license": "MIT",
+      "stars": 4535,
+      "archived": false,
+      "last_push": "2025-03-21",
+      "commercial": "yes",
+      "note": "MongoDB/MUI stack. Older but solid. Last push 2025-03."
+    },
+    {
+      "name": "advantailabs/kostra-boilerplate",
+      "category": "saas-starter",
+      "license": "NOASSERTION",
+      "stars": 30,
+      "archived": false,
+      "last_push": "2026-10-21",
+      "commercial": "verify:custom",
+      "note": "Only free starter with usage-based/credit billing. README says MIT but GitHub cannot match text."
+    },
+    {
+      "name": "vercel/nextjs-subscription-payments",
+      "category": "saas-starter",
+      "license": "MIT",
+      "stars": 7700,
+      "archived": true,
+      "last_push": "2025-01-23",
+      "commercial": "yes",
+      "note": "ARCHIVED 2025. Read it, don't build on it."
+    },
+    {
+      "name": "anthropics/skills",
+      "category": "ai-skills",
+      "license": "per-skill",
+      "stars": 203219,
+      "commercial": "verify:custom",
+      "note": "Anthropic's skill library. Many Apache-2.0 but license varies PER SKILL. Check folders.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "obra/superpowers",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 330510,
+      "commercial": "yes",
+      "note": "Plan-first development methodology as skills. Highest-signal repo in category.",
+      "archived": false,
+      "last_push": "2026-11-28"
+    },
+    {
+      "name": "hesreallyhim/awesome-claude-code",
+      "category": "ai-skills",
+      "license": "NOASSERTION",
+      "stars": 59182,
+      "commercial": "verify:custom",
+      "note": "Commands/hooks/workflows index. Read LICENSE.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "wshobson/agents",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 43113,
+      "commercial": "yes",
+      "note": "80+ subagent definitions.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "vercel-labs/skills",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 41619,
+      "commercial": "yes",
+      "note": "The npx skills installer. Use to pull anything else.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "VoltAgent/awesome-agent-skills",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 37697,
+      "commercial": "yes",
+      "note": "1000+ curated skills, explicitly not mass-generated.",
+      "archived": false,
+      "last_push": "2026-11-29"
+    },
+    {
+      "name": "davila7/claude-code-templates",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 34645,
+      "commercial": "yes",
+      "note": "Templates + CLI.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "alirezarezvani/claude-skills",
+      "category": "ai-skills",
+      "license": "MIT",
+      "stars": 30773,
+      "commercial": "yes",
+      "note": "400+ skills across engineering, marketing, finance, C-suite. 824 stdlib Python tools.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "EthicalML/agent-skills-marketplace",
+      "category": "ai-skills",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "commercial": "yes+notice",
+      "note": "Institute-maintained. Installs into Claude Code AND Copilot CLI.",
+      "archived": false,
+      "last_push": "2026-11-28"
+    },
+    {
+      "name": "modelcontextprotocol/servers",
+      "category": "ai-mcp",
+      "license": "MIT (per-server varies)",
+      "stars": 92422,
+      "commercial": "verify:custom",
+      "note": "First-party reference servers. Check each server folder.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "shadcn-ui/ui",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 129667,
+      "commercial": "yes",
+      "note": "Copy-paste React components you own as source. The default base for paid UI products.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "tailwindlabs/tailwindcss",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 99059,
+      "commercial": "yes",
+      "note": "Styling substrate. Committed to staying MIT.",
+      "archived": false,
+      "last_push": "2026-11-27"
+    },
+    {
+      "name": "saadeghi/daisyui",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 43067,
+      "commercial": "yes",
+      "note": "Semantic class names + 35 themes.",
+      "archived": false,
+      "last_push": "2026-11-26"
+    },
+    {
+      "name": "heroui-inc/heroui",
+      "category": "ui",
+      "license": "Apache-2.0",
+      "stars": 31344,
+      "commercial": "yes+notice",
+      "note": "Accessible React components on React Aria + Tailwind v4. Formerly NextUI.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "magicuidesign/magicui",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 23778,
+      "commercial": "yes",
+      "note": "Animated landing sections. The premium-feel shortcut.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "assistant-ui/assistant-ui",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 13499,
+      "commercial": "yes",
+      "note": "Chat UI primitives for AI products.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "tremorlabs/tremor",
+      "category": "ui",
+      "license": "Apache-2.0",
+      "stars": 3752,
+      "commercial": "yes+notice",
+      "note": "Dashboard charts and KPI cards. Last push 2025-10.",
+      "archived": false,
+      "last_push": "2025-10-10"
+    },
+    {
+      "name": "steven-tey/precedent",
+      "category": "ui",
+      "license": "MIT",
+      "stars": 5116,
+      "commercial": "yes",
+      "note": "Aesthetic Next.js starter. Last push 2024. Steal the taste.",
+      "archived": false,
+      "last_push": "2024-10-02"
+    },
+    {
+      "name": "lucide-icons/lucide",
+      "category": "icons",
+      "license": "ISC",
+      "stars": 26192,
+      "commercial": "yes",
+      "note": "2000+ icons. ISC = zero friction. Safest asset category to bundle.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "tabler/tabler-icons",
+      "category": "icons",
+      "license": "MIT",
+      "stars": 22898,
+      "commercial": "yes",
+      "note": "6000+ icons on one grid. Best for dense dashboards.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "supabase/supabase",
+      "category": "backend",
+      "license": "Apache-2.0",
+      "stars": 115731,
+      "commercial": "yes+notice",
+      "note": "Postgres + auth + storage + realtime. Default backend. Standard Postgres = no lock-in.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "appwrite/appwrite",
+      "category": "backend",
+      "license": "BSD-3-Clause",
+      "stars": 58720,
+      "commercial": "yes+notice",
+      "note": "All-in-one BaaS, best for web+mobile. Own API over MariaDB.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "pocketbase/pocketbase",
+      "category": "backend",
+      "license": "MIT",
+      "stars": 61615,
+      "archived": true,
+      "last_push": "2026-10-26",
+      "commercial": "yes",
+      "note": "Single binary + SQLite. WARNING: repo archived 2026-10. Check maintenance."
+    },
+    {
+      "name": "nhost/nhost",
+      "category": "backend",
+      "license": "MIT",
+      "stars": 9399,
+      "commercial": "yes",
+      "note": "Postgres + Hasura GraphQL + auth + storage.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "umami-software/umami",
+      "category": "analytics",
+      "license": "MIT",
+      "stars": 40523,
+      "commercial": "yes",
+      "note": "Lightest analytics. MIT means no AGPL concern. Start here.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "plausible/analytics",
+      "category": "analytics",
+      "license": "AGPL-3.0",
+      "stars": 29983,
+      "commercial": "caution:strong-copyleft",
+      "note": "Cleanest dashboard. Run unmodified as a service only. Never fork into your SaaS.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "PostHog/posthog",
+      "category": "analytics",
+      "license": "MIT core + ee/",
+      "stars": 41285,
+      "commercial": "verify:custom",
+      "note": "Product analytics + replay + flags. Heavy stack (ClickHouse/Kafka). ee/ is proprietary.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "matomo-org/matomo",
+      "category": "analytics",
+      "license": "GPL-3.0",
+      "stars": 22081,
+      "commercial": "caution:strong-copyleft",
+      "note": "GA4 replacement. Heatmaps/session replay are paid plugins.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "arp242/goatcounter",
+      "category": "analytics",
+      "license": "Open source (EUPL-style)",
+      "stars": 6210,
+      "commercial": "yes",
+      "note": "Tiniest analytics setup: one Go binary.",
+      "archived": false,
+      "last_push": "2026-09-27"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "category": "automation",
+      "license": "Sustainable Use License",
+      "stars": 212771,
+      "commercial": "restricted",
+      "note": "Free to use in your business. FORBIDS reselling as a hosted service. Not OSI open source.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "calcom/cal.com",
+      "category": "scheduling",
+      "license": "MIT",
+      "stars": 50530,
+      "commercial": "yes",
+      "note": "Scheduling. MIT for a whole product category is notable.",
+      "archived": false,
+      "last_push": "2026-11-13"
+    },
+    {
+      "name": "documenso/documenso",
+      "category": "docs",
+      "license": "AGPL-3.0",
+      "stars": 15972,
+      "commercial": "caution:strong-copyleft",
+      "note": "DocuSign alternative. Run as service, don't fork.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "docusealco/docuseal",
+      "category": "docs",
+      "license": "AGPL-3.0",
+      "stars": 19210,
+      "commercial": "caution:strong-copyleft",
+      "note": "Lighter e-signature. Same AGPL rule.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "formbricks/formbricks",
+      "category": "surveys",
+      "license": "AGPL core",
+      "stars": 13325,
+      "commercial": "verify:custom",
+      "note": "Surveys + feedback. AGPL core plus enterprise parts.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "dubinc/dub",
+      "category": "links",
+      "license": "AGPL-3.0",
+      "stars": 25251,
+      "commercial": "verify:custom",
+      "note": "Link shortener + affiliate. AGPL per repo docs.",
+      "archived": false,
+      "last_push": "2026-10-27"
+    },
+    {
+      "name": "chatwoot/chatwoot",
+      "category": "support",
+      "license": "MIT core + enterprise/",
+      "stars": 40883,
+      "commercial": "verify:custom",
+      "note": "Support inbox. MIT core, commercial enterprise/ directory.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "twentyhq/twenty",
+      "category": "crm",
+      "license": "AGPL + commercial",
+      "stars": 61768,
+      "commercial": "verify:custom",
+      "note": "CRM. Check the specific license file.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "nocodb/nocodb",
+      "category": "internal-tools",
+      "license": "AGPL-3.0",
+      "stars": 65667,
+      "commercial": "caution:strong-copyleft",
+      "note": "Airtable alternative.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "appsmithorg/appsmith",
+      "category": "internal-tools",
+      "license": "Apache-2.0",
+      "stars": 41335,
+      "commercial": "yes+notice",
+      "note": "Retool alternative. Permissive — usable in products.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "medusajs/medusa",
+      "category": "commerce",
+      "license": "MIT core",
+      "stars": 37552,
+      "commercial": "verify:custom",
+      "note": "Commerce backend. Verify per-package licenses.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "triggerdotdev/trigger.dev",
+      "category": "jobs",
+      "license": "Apache-2.0",
+      "stars": 16857,
+      "commercial": "yes+notice",
+      "note": "Background jobs and long-running tasks with real DX.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "resend/react-email",
+      "category": "email",
+      "license": "MIT",
+      "stars": 20024,
+      "commercial": "yes",
+      "note": "Transactional email as React components.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "knadh/listmonk",
+      "category": "email",
+      "license": "AGPL-3.0",
+      "stars": 24533,
+      "commercial": "caution:strong-copyleft",
+      "note": "Self-hosted newsletter engine. Single Go binary.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "growthbook/growthbook",
+      "category": "experiments",
+      "license": "MIT core",
+      "stars": 8677,
+      "commercial": "yes",
+      "note": "A/B testing + flags with a real stats engine.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "vercel/ai",
+      "category": "ai-sdk",
+      "license": "Apache-2.0",
+      "stars": 28320,
+      "commercial": "yes+notice",
+      "note": "AI SDK: streaming, tools, providers. Default for web AI products.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "category": "scraping",
+      "license": "AGPL-3.0",
+      "stars": 214442,
+      "commercial": "caution:strong-copyleft",
+      "note": "Best web-to-markdown. Run as separate service. Never fork.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "browser-use/browser-use",
+      "category": "scraping",
+      "license": "MIT",
+      "stars": 122507,
+      "commercial": "yes",
+      "note": "Agentic browser control. MIT = build a product on it.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "microsoft/playwright",
+      "category": "scraping",
+      "license": "Apache-2.0",
+      "stars": 101523,
+      "commercial": "yes+notice",
+      "note": "Browser automation substrate for testing and scraping.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "adbar/trafilatura",
+      "category": "scraping",
+      "license": "Apache-2.0",
+      "stars": 7273,
+      "commercial": "yes+notice",
+      "note": "Best article text extraction. License-safe Firecrawl alternative.",
+      "archived": false,
+      "last_push": "2026-11-27"
+    },
+    {
+      "name": "docling-project/docling",
+      "category": "data",
+      "license": "MIT",
+      "stars": 71281,
+      "commercial": "yes",
+      "note": "PDF/DOCX/PPTX to structured markdown. IBM. Genuinely good.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "microsoft/markitdown",
+      "category": "data",
+      "license": "MIT",
+      "stars": 199310,
+      "commercial": "yes",
+      "note": "Anything to markdown.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "category": "media",
+      "license": "Unlicense",
+      "stars": 212164,
+      "commercial": "yes",
+      "note": "Video/audio download. Public domain.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "ggerganov/whisper.cpp",
+      "category": "media",
+      "license": "MIT",
+      "stars": 55757,
+      "commercial": "yes",
+      "note": "Local speech-to-text. No API cost.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "duckdb/duckdb",
+      "category": "data",
+      "license": "MIT",
+      "stars": 43584,
+      "commercial": "yes",
+      "note": "Analytical SQL on local files. The indie data warehouse.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "pgvector/pgvector",
+      "category": "data",
+      "license": "PostgreSQL",
+      "stars": 23892,
+      "commercial": "yes",
+      "note": "Vector search inside Postgres. No separate vector DB needed under ~5M rows.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "qdrant/qdrant",
+      "category": "data",
+      "license": "Apache-2.0",
+      "stars": 35842,
+      "commercial": "yes+notice",
+      "note": "Dedicated vector DB, self-hostable.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "TryGhost/Ghost",
+      "category": "publishing",
+      "license": "MIT",
+      "stars": 55967,
+      "commercial": "yes",
+      "note": "Best open-source publishing platform. Memberships + Stripe built in.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "coollabsio/coolify",
+      "category": "deploy",
+      "license": "Apache-2.0",
+      "stars": 67465,
+      "commercial": "yes+notice",
+      "note": "Self-hosted Vercel/Heroku replacement. 200+ one-click services.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "basecamp/kamal",
+      "category": "deploy",
+      "license": "MIT",
+      "stars": 14776,
+      "commercial": "yes",
+      "note": "Deploy containers to any VPS.",
+      "archived": false,
+      "last_push": "2026-11-18"
+    },
+    {
+      "name": "louislam/uptime-kuma",
+      "category": "monitoring",
+      "license": "MIT",
+      "stars": 95100,
+      "commercial": "yes",
+      "note": "Self-hosted uptime monitoring. Install before you launch.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "dgtlmoon/changedetection.io",
+      "category": "monitoring",
+      "license": "Apache-2.0",
+      "stars": 36174,
+      "commercial": "yes+notice",
+      "note": "Watch any page for changes. Foundation for every alerts product.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "gitroomhq/postiz-app",
+      "category": "social",
+      "license": "AGPL-3.0",
+      "stars": 42821,
+      "commercial": "verify:custom",
+      "note": "Main open-source social scheduler. Self-hostable.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "better-auth/better-auth",
+      "category": "auth",
+      "license": "MIT",
+      "stars": 30954,
+      "commercial": "yes",
+      "note": "TypeScript-first auth. Modern NextAuth replacement.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "boxyhq/jackson",
+      "category": "auth",
+      "license": "Apache-2.0",
+      "stars": 2270,
+      "commercial": "yes+notice",
+      "note": "SAML/OIDC bridge. Cheapest path to enterprise SSO.",
+      "archived": false,
+      "last_push": "2026-07-27"
+    },
+    {
+      "name": "directus/directus",
+      "category": "backend",
+      "license": "BSL-1.1",
+      "stars": 38791,
+      "commercial": "restricted",
+      "note": "Great admin UI. BSL — no competing managed service until change date.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "parse-community/parse-server",
+      "category": "backend",
+      "license": "Apache-2.0",
+      "stars": 21398,
+      "commercial": "yes+notice",
+      "note": "Legacy but battle-tested BaaS.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "nextauthjs/next-auth",
+      "category": "auth",
+      "license": "ISC",
+      "stars": 28390,
+      "commercial": "yes",
+      "note": "Auth.js. OAuth, email and passkey auth for Next.js and friends. ISC — ship it in a paid product.",
+      "archived": false,
+      "last_push": "2026-07-22"
+    },
+    {
+      "name": "supertokens/supertokens-core",
+      "category": "auth",
+      "license": "Apache-2.0 + EE",
+      "stars": 15342,
+      "commercial": "verify:custom",
+      "note": "Apache-2.0 core with an ee/ folder under a separate enterprise license. Sessions, MFA, SSO, passwordless.",
+      "archived": false,
+      "last_push": "2026-11-27"
+    },
+    {
+      "name": "stripe/stripe-node",
+      "category": "payments",
+      "license": "MIT",
+      "stars": 4585,
+      "commercial": "yes",
+      "note": "Official Stripe Node SDK. MIT — you still pay Stripe processing fees, but the code is yours.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "juspay/hyperswitch",
+      "category": "payments",
+      "license": "Apache-2.0",
+      "stars": 45957,
+      "commercial": "yes+notice",
+      "note": "Open payments switch: route across PSPs, add retries and smart fallbacks. Apache-2.0, keep NOTICE.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "polarsource/polar",
+      "category": "payments",
+      "license": "Apache-2.0",
+      "stars": 10526,
+      "commercial": "yes+notice",
+      "note": "Merchant-of-record billing and checkout built for developers. Apache-2.0.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "resend/resend-node",
+      "category": "email",
+      "license": "MIT",
+      "stars": 987,
+      "commercial": "yes",
+      "note": "Transactional email SDK with a clean API. MIT; the sending service is paid.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "meilisearch/meilisearch",
+      "category": "search",
+      "license": "MIT + BUSL-1.1",
+      "stars": 60077,
+      "commercial": "verify:custom",
+      "note": "Fast typo-tolerant search. MIT core, but enterprise features are BUSL-1.1 — check which build you ship.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "typesense/typesense",
+      "category": "search",
+      "license": "GPL-3.0",
+      "stars": 27197,
+      "commercial": "caution:strong-copyleft",
+      "note": "Typo-tolerant search engine. GPL-3.0 — keep it a separate service, never link it into your binary.",
+      "archived": false,
+      "last_push": "2026-11-27"
+    },
+    {
+      "name": "minio/minio",
+      "category": "storage",
+      "license": "AGPL-3.0",
+      "stars": 61286,
+      "commercial": "caution:strong-copyleft",
+      "note": "S3-compatible object storage. AGPL-3.0, and archived in 2026 — check forks such as SeaweedFS or Garage first.",
+      "archived": true,
+      "last_push": "2026-04-24"
+    },
+    {
+      "name": "vitest-dev/vitest",
+      "category": "testing",
+      "license": "MIT",
+      "stars": 17579,
+      "commercial": "yes",
+      "note": "Vite-native test runner with a Jest-compatible API. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "expo/expo",
+      "category": "mobile",
+      "license": "MIT",
+      "stars": 53918,
+      "commercial": "yes",
+      "note": "React Native toolchain and OTA updates. MIT; EAS cloud builds are the paid part.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "i18next/i18next",
+      "category": "i18n",
+      "license": "MIT",
+      "stars": 8671,
+      "commercial": "yes",
+      "note": "The de-facto i18n framework for JavaScript. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "Unleash/unleash",
+      "category": "flags",
+      "license": "AGPL-3.0",
+      "stars": 14350,
+      "commercial": "caution:strong-copyleft",
+      "note": "Feature flags and progressive rollout. AGPL-3.0 — separate service only.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "payloadcms/payload",
+      "category": "cms",
+      "license": "MIT",
+      "stars": 46084,
+      "commercial": "yes",
+      "note": "Next.js-native headless CMS and admin UI. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "strapi/strapi",
+      "category": "cms",
+      "license": "MIT + EE",
+      "stars": 73620,
+      "commercial": "verify:custom",
+      "note": "MIT community edition; the ee/ folder is under a separate enterprise license. Headless CMS.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "heyform/heyform",
+      "category": "forms",
+      "license": "AGPL-3.0",
+      "stars": 9091,
+      "commercial": "caution:strong-copyleft",
+      "note": "Self-hosted form builder with logic and payments. AGPL-3.0 — separate service.",
+      "archived": false,
+      "last_push": "2026-11-25"
+    },
+    {
+      "name": "maplibre/maplibre-gl-js",
+      "category": "maps",
+      "license": "BSD-3-Clause",
+      "stars": 12231,
+      "commercial": "yes",
+      "note": "Open fork of Mapbox GL JS. BSD-3-Clause (GitHub reports NOASSERTION, the LICENSE.txt is clear).",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "novuhq/novu",
+      "category": "notifications",
+      "license": "MIT + EE",
+      "stars": 40451,
+      "commercial": "verify:custom",
+      "note": "Notification infrastructure across email, SMS, push and in-app. MIT core; ee/ is separate.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "tesseract-ocr/tesseract",
+      "category": "pdf",
+      "license": "Apache-2.0",
+      "stars": 77747,
+      "commercial": "yes+notice",
+      "note": "The standard open-source OCR engine. Apache-2.0 — keep the NOTICE file.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "usebruno/bruno",
+      "category": "devtools",
+      "license": "MIT",
+      "stars": 48689,
+      "commercial": "yes",
+      "note": "Offline-first API client, a Postman alternative. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "hoppscotch/hoppscotch",
+      "category": "devtools",
+      "license": "MIT",
+      "stars": 81030,
+      "commercial": "yes",
+      "note": "API client and collaboration platform. MIT.",
+      "archived": false,
+      "last_push": "2026-11-30"
+    },
+    {
+      "name": "saleor/saleor",
+      "category": "commerce",
+      "license": "BSD-3-Clause",
+      "stars": 23624,
+      "commercial": "yes",
+      "note": "Headless, GraphQL-first e-commerce. BSD-3-Clause.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "vendure-ecommerce/vendure",
+      "category": "commerce",
+      "license": "GPL-3.0 / commercial",
+      "stars": 8630,
+      "commercial": "caution:strong-copyleft",
+      "note": "Dual-licensed: GPLv3 by default, or a paid Vendure Commercial License. Headless commerce.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "zammad/zammad",
+      "category": "support",
+      "license": "AGPL-3.0",
+      "stars": 6163,
+      "commercial": "caution:strong-copyleft",
+      "note": "Helpdesk and ticketing. AGPL-3.0 — run it as a separate service.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "activepieces/activepieces",
+      "category": "automation",
+      "license": "MIT + EE",
+      "stars": 25827,
+      "commercial": "verify:custom",
+      "note": "No-code automation with 200+ integrations. MIT core; ee/ is separate.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "YOURLS/YOURLS",
+      "category": "links",
+      "license": "MIT",
+      "stars": 12330,
+      "commercial": "yes",
+      "note": "Self-hosted URL shortener with stats and an API. MIT.",
+      "archived": false,
+      "last_push": "2026-11-29"
+    },
+    {
+      "name": "mendableai/firecrawl-mcp-server",
+      "category": "ai-mcp",
+      "license": "MIT",
+      "stars": 7965,
+      "commercial": "yes",
+      "note": "MCP server for crawling and scraping the web. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "remotion-dev/remotion",
+      "category": "video",
+      "license": "Remotion License",
+      "stars": 77048,
+      "commercial": "restricted",
+      "note": "React video rendering. Free for individuals and small teams; larger for-profit companies need a paid licence.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "grafana/grafana",
+      "category": "monitoring",
+      "license": "AGPL-3.0",
+      "stars": 78387,
+      "commercial": "caution:strong-copyleft",
+      "note": "Dashboards and observability. AGPL-3.0 — separate service, or pay for Grafana Cloud.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    },
+    {
+      "name": "refinedev/refine",
+      "category": "internal-tools",
+      "license": "MIT",
+      "stars": 36094,
+      "commercial": "yes",
+      "note": "React framework for admin panels and internal tools. MIT.",
+      "archived": false,
+      "last_push": "2026-09-10"
+    },
+    {
+      "name": "facebook/docusaurus",
+      "category": "docs",
+      "license": "MIT",
+      "stars": 66821,
+      "commercial": "yes",
+      "note": "Static documentation sites from Markdown. MIT.",
+      "archived": false,
+      "last_push": "2026-12-01"
+    }
+  ]
+}
