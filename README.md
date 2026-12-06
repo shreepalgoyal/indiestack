@@ -152,26 +152,37 @@ Detailed in `09-productization-playbook.md`. Short version:
 
 ## Publishing it
 
-The whole thing is static files in `app/` — no build step, no server, no
-database. `_headers` and `_redirects` are read by Cloudflare Pages; `vercel.json`
-does the same job for Vercel. `404.html` is picked up by both.
+Live at **https://indiestack.pages.dev**. The GitHub repo is connected to the
+Cloudflare Pages project, so **a push to `main` is the deploy** — no manual
+upload, no CI file to maintain.
+
+| Setting | Value |
+|---|---|
+| Project | `indiestack` |
+| Repo | `shreepalgoyal/indiestack`, branch `main` |
+| Build command | *(none — `app/` is committed already built)* |
+| Output directory | `app` |
+
+Because there is no build step, **generated files must be regenerated before
+you push**. The deploy publishes whatever is in `app/`, so committing a change
+to `catalog.json` without rebuilding `app/data.js` ships stale data:
 
 ```bash
-# Cloudflare Pages (recommended: free, fast, reads _headers + _redirects)
-npx wrangler pages deploy app --project-name indie-stack
-
-# Vercel
-npx vercel --prod
-
-# or literally anything
-cd app && python3 -m http.server 4321
+# after editing catalog.json or scripts/
+./scripts/build-data.sh
+node scripts/build-pages.js --base=https://indiestack.pages.dev
+git add -A && git commit -m "…" && git push      # deploys
 ```
 
-Build the pages against the real origin first, or the sitemap and canonical
-tags will point at the wrong place:
+Preview deployments are enabled: pushing any other branch, or opening a pull
+request, produces its own `<hash>.indiestack.pages.dev` URL and a PR comment,
+so you can check a change before it reaches production.
+
+Anything else works too, since the output is plain static files:
 
 ```bash
-node scripts/build-pages.js --base=https://yourdomain.com
+cd app && python3 -m http.server 4321   # local
+npx vercel --prod                        # or Vercel
 ```
 
 ### Before you go live
@@ -185,8 +196,8 @@ Edit `app/config.js` — it is the only file that needs your details:
 | `analyticsDomain` | Loads Plausible for that domain | Yes — nothing loads |
 | `emailEndpoint` | Any URL that accepts `POST {"email": "..."}` (Buttondown, Formspree, a Worker) | Yes — the capture form stays hidden instead of pretending to work |
 
-Then: `./scripts/build-data.sh && node scripts/build-pages.js --base=https://yourdomain.com`,
-deploy, and check `/about/`, `/method/`, `/check/` and one `/tool/…/` page in both themes.
+Then commit and push. Check `/about/`, `/method/`, `/check/` and one `/tool/…/`
+page in both themes on the preview URL before merging.
 
 What the static output gives you that the single-page app could not: 116
 indexable URLs, `SoftwareSourceCode` structured data per tool, canonical links,
