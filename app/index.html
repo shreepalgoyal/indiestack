@@ -65,6 +65,7 @@
 </div>
 
 <div class="shell" id="catalogView">
+  <h1 class="sr-only">Open-source tools and licences you can ship in a paid product</h1>
 
   <aside class="filters" id="filters" aria-label="Filters">
 
@@ -77,18 +78,18 @@
     <div class="filters__body" id="filterBody">
 
     <div class="filters__group">
-      <h3>Commercial safety</h3>
+      <h2>Commercial safety</h2>
       <div id="safetyFilters"></div>
       <p class="mixbar__cap"><span>Safety mix</span><span><b id="mixSafe">—</b> shippable</span></p>
       <div class="mixbar" id="mixBar" aria-hidden="true"></div>
     </div>
     <div class="filters__group">
-      <h3>Category</h3>
+      <h2>Category</h2>
       <div id="catFilters"></div>
       <button class="linkbtn catmore" id="catMore" type="button" hidden>Show all</button>
     </div>
     <div class="filters__group">
-      <h3>Maintenance</h3>
+      <h2>Maintenance</h2>
       <div class="switchlist">
         <label class="switch">
           <input type="checkbox" id="hideArchived">
@@ -110,7 +111,7 @@
   </aside>
 
   <main class="main">
-    <h1 class="sr-only">Open-source tools and licences you can ship in a paid product</h1>
+    <h2 class="sr-only">Tools</h2>
     <div class="toolbar">
       <p class="toolbar__count" id="resultCount" aria-live="polite">—</p>
       <div class="toolbar__right">
@@ -134,7 +135,7 @@
           <span>Surprise me</span>
         </button>
         <label class="sortlabel" for="sort">Sort</label>
-        <select id="sort" class="select">
+        <select id="sort" class="select" aria-label="Sort tools">
           <option value="stars">Most stars</option>
           <option value="fresh">Recently updated</option>
           <option value="name">Name A–Z</option>
@@ -228,7 +229,7 @@
     <h2 class="sr-only" id="palTitle">Jump to a tool, filter, or action</h2>
     <div class="palette__field">
       <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <input id="palInput" type="text" role="combobox" aria-expanded="true" aria-controls="palList"
+      <input id="palInput" type="text" role="combobox" aria-label="Search tools, filters and actions" aria-expanded="true" aria-controls="palList"
              aria-autocomplete="list" aria-activedescendant="" autocomplete="off" spellcheck="false"
              placeholder="Search 112 tools, licences, filters, actions…">
       <kbd>esc</kbd>

@@ -83,6 +83,20 @@ for (const page of pages) {
     if (!/\balt\s*=/.test(img)) err(rel, "img without alt: " + img.slice(0, 80));
   }
 
+  /* a control needs a name that survives its label being hidden at narrow
+     widths — which is exactly what happened to the sort select on phones */
+  for (const m of html.matchAll(/<(select|input)\b[^>]*>/g)) {
+    const kind = m[1], tag = m[0];
+    if (/type\s*=\s*"(?:hidden|submit|button|reset|image)"/.test(tag)) continue;
+    if (/\b(?:aria-label|aria-labelledby|title)\s*=/.test(tag)) continue;
+    const id = (tag.match(/\bid\s*=\s*"([^"]+)"/) || [])[1];
+    if (id && new RegExp('<label[^>]*\\bfor\\s*=\\s*"' + id + '"').test(html)) continue;
+    /* implicit label: <label><input></label> needs no for= */
+    const before = html.slice(0, m.index);
+    if (before.lastIndexOf("<label") > before.lastIndexOf("</label>")) continue;
+    err(rel, "unnamed <" + kind + "> control: " + tag.slice(0, 70));
+  }
+
   const title = html.match(/<title>([^<]*)<\/title>/);
   if (!title || !title[1].trim()) err(rel, "missing or empty <title>");
 }
